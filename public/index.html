@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nhà Thờ Đêm Noel Online</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1080" height="1920"></canvas>
+
+    <!-- Top HUD: thanh Giờ Lễ 0h + hướng dẫn -->
+    <div id="hud">
+      <div class="mass">
+        <div class="mass-label">⛪ Giờ Lễ 0h</div>
+        <div class="mass-bar">
+          <div class="mass-fill" id="massFill"></div>
+          <div class="mass-text" id="massText">0%</div>
+        </div>
+      </div>
+      <div class="guide">
+        <div class="g"><i>❤️</i><div><b>Thả tim · Follow</b><span>Vào sân nhà thờ</span></div></div>
+        <div class="g"><i>🕯️</i><div><b>uoc + điều ước</b><span>Thắp nến, ước nguyện</span></div></div>
+        <div class="g"><i>🙏</i><div><b>xungtoi + lời thú</b><span>Xưng tội vui vẻ</span></div></div>
+        <div class="g"><i>🎁</i><div><b>Quà 1–10 xu</b><span>Nến Vàng · Cầu Duyên</span></div></div>
+        <div class="g"><i>🔔</i><div><b>Quà 15–50 xu</b><span>Rung chuông nhà thờ</span></div></div>
+        <div class="g"><i>✨</i><div><b>Quà 100+ xu</b><span>Phép Màu Giáng Sinh</span></div></div>
+      </div>
+      <!-- Ticker thông báo + Top 3 người tặng quà -->
+      <div class="info-row">
+        <div id="ticker" class="ticker idle"><span></span></div>
+        <div id="top3" class="top3 empty"></div>
+      </div>
+    </div>
+
+    <!-- Thước Pháo Hoa: đủ số nến được tặng thì bắn pháo hoa (mốc 1, 2, 3...) -->
+    <div id="fwGauge" class="fw-gauge off">
+      <div class="fw-ico">🎆</div>
+      <div class="fw-title">PHÁO HOA</div>
+      <div class="fw-level">MỐC <b id="fwLevel">1</b></div>
+      <div class="fw-tube"><div class="fw-fill" id="fwFill"></div><div class="fw-ticks" id="fwTicks"></div></div>
+      <div class="fw-count"><b id="fwCount">0</b><span>/<i id="fwNeed">1</i></span></div>
+      <div class="fw-hint" id="fwHint">Còn 1 nến</div>
+      <div class="fw-sub" id="fwSub">Tặng nến 🕯️</div>
+    </div>
+
+    <!-- Banner (Rung Chuông / Nến Vàng) -->
+    <div id="banner" class="banner"></div>
+
+    <!-- Tiêu đề Phép Màu -->
+    <div id="miracleCap" class="miracle-cap">
+      <div class="mc-title"></div>
+      <div class="mc-name"></div>
+      <div class="mc-wish"></div>
+    </div>
+
+    <!-- Tiêu đề Giờ Lễ 0h -->
+    <div id="massCap" class="mass-cap">
+      <div class="mc-title"></div>
+      <div class="mc-sub"></div>
+    </div>
+
+    <!-- Popup Xưng Tội -->
+    <div id="confess" class="confess">
+      <div class="cf-head">
+        <canvas class="cf-avatar" width="120" height="120"></canvas>
+        <div>
+          <div class="cf-label">🙏 Phòng Xưng Tội</div>
+          <div class="cf-name"></div>
+        </div>
+      </div>
+      <div class="cf-text"></div>
+      <div class="cf-divider"><span>⚖️ Phán quyết Giáng Sinh</span></div>
+      <div class="cf-verdict"></div>
+    </div>
+  </div>
+
+  <!-- Bảng điều khiển Test Mode: chỉ hiện với ?debug=true -->
+  <aside id="debug" class="debug" hidden>
+    <header>
+      <b>⛪ TEST MODE</b>
+      <button id="dbgCollapse" title="Thu gọn">–</button>
+    </header>
+    <div class="dbg-body">
+      <section>
+        <h3>Kết nối</h3>
+        <div class="status-row"><span class="dot" id="stWs"></span> Server game <small id="stWsText">…</small></div>
+        <div class="status-row"><span class="dot" id="stTf"></span> TikFinity <small id="stTfText">…</small></div>
+        <div class="status-row"><span class="dot" id="stTt"></span> TikTok LIVE <small id="stTtText">…</small></div>
+        <div class="row">
+          <input id="ttUser" placeholder="username TikTok (không cần @)" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="row">
+          <button id="ttConnect" class="primary">Kết nối LIVE</button>
+          <button id="ttDisconnect">Ngắt</button>
+          <button id="tfReconnect" title="Kết nối lại TikFinity Desktop">↻ TikFinity</button>
+        </div>
+      </section>
+      <section>
+        <h3>Người xem</h3>
+        <div class="grid g3">
+          <button data-sim="like">❤️ Thả tim <kbd>L</kbd></button>
+          <button data-sim="follow">➕ Follow <kbd>F</kbd></button>
+          <button data-sim="crowd">👥 +10 <kbd>0</kbd></button>
+        </div>
+        <div class="row">
+          <input id="dbgText" placeholder="Nội dung comment (trống = ngẫu nhiên)" autocomplete="off">
+        </div>
+        <div class="grid g3">
+          <button data-sim="wish">🕯️ uoc … <kbd>U</kbd></button>
+          <button data-sim="confess">🙏 xungtoi <kbd>X</kbd></button>
+          <button data-sim="comment">💬 Thường <kbd>C</kbd></button>
+        </div>
+      </section>
+      <section>
+        <h3>Quà tặng</h3>
+        <div class="grid">
+          <button data-sim="goldCandle" class="g1">🌹 Nến Vàng 1 xu <kbd>1</kbd></button>
+          <button data-sim="matchmaking" class="g2">💗 Cầu Duyên 5 xu <kbd>2</kbd></button>
+          <button data-sim="bell" class="g3">🔔 Chuông 30 xu <kbd>3</kbd></button>
+          <button data-sim="miracle" class="g4">✨ Phép Màu 100 xu <kbd>4</kbd></button>
+          <button data-sim="combo" class="g1">🌹×20 Combo <kbd>5</kbd></button>
+          <button data-sim="progress" class="g5">⏫ +25% Giờ Lễ <kbd>9</kbd></button>
+        </div>
+        <div class="row">
+          <button data-sim="resetProgress">↺ Đưa thanh Giờ Lễ về 0</button>
+        </div>
+      </section>
+      <section>
+        <h3>Âm thanh</h3>
+        <div class="row">
+          <button id="btnSound">🔇 Âm thanh tab này</button>
+          <button id="btnMusic">🎵 Nhạc nền</button>
+        </div>
+        <div class="row">
+          <span id="nowPlaying" class="now-playing">🎶 …</span>
+          <button id="btnNext" title="Chuyển bài nhạc nền trên mọi màn hình (phím N)">⏭ Bài tiếp</button>
+        </div>
+        <p class="hint">"Nhạc nền" bật/tắt cho mọi màn hình (OBS, LIVE Studio). "Âm thanh tab này" chỉ áp dụng cho tab Test Mode — để TẮT khi đang LIVE để không nghe 2 lần. Nhạc nền tự đổi bài sau mỗi bài; muốn thêm bài riêng hãy chép file mp3 vào <code>public/assets/audio/music/</code>. Phím <kbd>M</kbd> nhạc, <kbd>N</kbd> bài tiếp, <kbd>S</kbd> âm thanh.</p>
+      </section>
+      <section>
+        <h3>Tự động</h3>
+        <div class="auto-row">
+          <label class="check"><input type="checkbox" id="autoWishOn"> 🎄 Thả câu chúc mỗi</label>
+          <input type="number" id="autoWishSec" min="3" max="3600" step="1"> giây <small id="autoWishNext"></small>
+        </div>
+        <details class="wish-list">
+          <summary>Danh sách câu chúc riêng</summary>
+          <textarea id="autoWishList" rows="5" placeholder="Mỗi dòng 1 câu chúc. Để trống = dùng 20 câu chúc Giáng Sinh có sẵn."></textarea>
+          <button id="autoWishSave">💾 Lưu danh sách</button>
+        </details>
+        <div class="auto-row">
+          <label class="check"><input type="checkbox" id="autoBellOn"> 🔔 Rung chuông mỗi</label>
+          <input type="number" id="autoBellSec" min="10" max="3600" step="1"> giây <small id="autoBellNext"></small>
+        </div>
+        <div id="gifters"></div>
+        <p class="hint">Người tặng tự động: chọn 1 người (người xem TikTok 📱 hoặc khách mô phỏng 🧪 đang trong sân), nhập số xu và số giây rồi tích ô để bật. Quà tự động chạy hiệu ứng như quà thật (1–14 xu Nến Vàng, 15–99 xu Rung Chuông, từ 100 xu Phép Màu) nhưng không tính vào Top người tặng. Cài đặt được lưu lại khi mở lại server.</p>
+      </section>
+      <section>
+        <h3>Pháo hoa</h3>
+        <div class="auto-row">
+          <label class="check"><input type="checkbox" id="fwOn"> 🎆 Bắn pháo hoa khi đủ số nến</label>
+        </div>
+        <div class="auto-row">
+          <label class="check"><input type="checkbox" id="fwMusic"> 🎺 Nhạc chúc mừng khi bắn</label>
+        </div>
+        <div class="auto-row">
+          Mốc 1 cần <input type="number" id="fwStart" min="1" max="1000" step="1" title="Số nến cần cho mốc 1"> · mỗi mốc + <input type="number" id="fwStep" min="0" max="100" step="1" title="Mỗi mốc sau cần thêm bao nhiêu nến"> nến
+        </div>
+        <div class="row"><span id="fwStatus" class="now-playing">🎆 …</span></div>
+        <div class="auto-row">
+          <button id="fwTest">🎆 Bắn thử mốc</button><input type="number" id="fwTestLevel" min="1" max="999" step="1">
+          <button id="fwReset">↺ Về mốc 1</button>
+        </div>
+        <p class="hint">Cứ đủ số nến được tặng (quà Nến Vàng 1–14 xu, tính cả combo và quà tự động) thì pháo hoa bắn trên mọi màn hình. Mặc định mốc 1 cần 1 nến, mốc 2 cần 2 nến, mốc 3 cần 3 nến… Mốc càng cao pháo hoa càng lâu, càng nhiều kiểu: trái tim (mốc 2), liễu vàng (3), ngôi sao (4), cây thông (6), bông tuyết (8)… và kết thúc bằng số mốc viết bằng pháo hoa. Nhạc chúc mừng: kèn hiệu, giai điệu "Joy to the World", chuông lấp lánh và hợp âm kết khi số mốc hiện lên (nhạc nền tự nhỏ lại trong lúc đó). "Bắn thử" không làm đổi tiến độ. Mốc hiện tại được lưu lại khi mở lại server.</p>
+      </section>
+      <section>
+        <h3>Khung hình LIVE</h3>
+        <div id="screenList" class="screen-list"></div>
+        <div class="auto-row">
+          <span>Chỉnh cho</span>
+          <select id="frameKind" class="grow">
+            <option value="studio">📱 TikTok LIVE Studio</option>
+            <option value="obs">🖥️ OBS / trình duyệt</option>
+          </select>
+        </div>
+        <div class="auto-row">
+          <span>Kiểu khớp</span>
+          <select id="frameFit" class="grow">
+            <option value="contain">Vừa khung (mặc định)</option>
+            <option value="cover">Lấp đầy (cắt phần thừa)</option>
+            <option value="stretch">Kéo giãn đủ trang</option>
+            <option value="native">Giữ nguyên 1080×1920</option>
+          </select>
+        </div>
+        <div class="auto-row">
+          <span>Phóng to</span>
+          <input type="range" id="frameZoom" class="grow" min="25" max="300" step="1">
+          <input type="number" id="frameZoomN" min="25" max="300" step="1"> %
+        </div>
+        <div class="auto-row">
+          Dịch ngang <input type="number" id="frameX" min="-1080" max="1080" step="10"> · dọc <input type="number" id="frameY" min="-1920" max="1920" step="10"> px
+        </div>
+        <div class="auto-row">
+          <label class="check"><input type="checkbox" id="frameGuide"> 📐 Hiện khung căn chỉnh trên màn LIVE</label>
+        </div>
+        <div class="auto-row"><button id="frameReset">↺ Về mặc định</button></div>
+        <p class="hint">Mỗi màn hình LIVE báo kích thước trang mà OBS/LIVE Studio thật sự cấp cho game. Chuẩn là <b>1080×1920, DPR 1, game 100%</b>. Nếu khác, game tự co cho vừa nên trông nhỏ. Bật "khung căn chỉnh" để thấy mép trang (vàng) và mép game (hồng) ngay trên LIVE Studio, rồi chỉnh kiểu khớp / % phóng to cho khớp khung LIVE. Thay đổi áp dụng ngay, không cần tải lại nguồn, và được lưu lại. Khung căn chỉnh tự tắt sau 10 phút; nhớ tắt trước khi LIVE.</p>
+      </section>
+      <section>
+        <h3>Khác</h3>
+        <div class="row">
+          <button id="btnReset" class="danger">⟲ Xóa phiên</button>
+          <a id="obsLink" target="_blank" rel="noopener">Mở màn hình LIVE ↗</a>
+        </div>
+        <p class="hint">OBS: <code id="obsUrl"></code><br>LIVE Studio: <code id="studioUrl"></code></p>
+        <label class="check"><input type="checkbox" id="dbgMarkers"> Hiện điểm neo / vùng sân</label>
+        <p class="hint" id="fpsText"></p>
+      </section>
+    </div>
+  </aside>
+
+  <script src="game.js"></script>
+</body>
+</html>

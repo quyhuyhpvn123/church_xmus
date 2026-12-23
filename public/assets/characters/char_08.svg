@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Teen wearing green elf hat with bell on tip and pointed ears -->
+  <defs>
+    <radialGradient id="c08_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#8a2335"/>
+      <stop offset="65%" stop-color="#52121e"/>
+      <stop offset="100%" stop-color="#2b070e"/>
+    </radialGradient>
+    <radialGradient id="c08_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#ffe5d1"/>
+      <stop offset="75%" stop-color="#f7c7a6"/>
+      <stop offset="100%" stop-color="#e3ab86"/>
+    </radialGradient>
+    <linearGradient id="c08_hat" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#3bb364"/>
+      <stop offset="65%" stop-color="#218042"/>
+      <stop offset="100%" stop-color="#14542b"/>
+    </linearGradient>
+    <linearGradient id="c08_red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef3b4a"/>
+      <stop offset="100%" stop-color="#ad1a27"/>
+    </linearGradient>
+    <radialGradient id="c08_bell" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fff4b0"/>
+      <stop offset="55%" stop-color="#f5c23b"/>
+      <stop offset="100%" stop-color="#b87c14"/>
+    </radialGradient>
+    <linearGradient id="c08_hair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d46331"/>
+      <stop offset="100%" stop-color="#963918"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c08_bg)"/>
+  <g opacity="0.24" fill="#ffe69e">
+    <circle cx="52" cy="70" r="4"/>
+    <circle cx="206" cy="156" r="4"/>
+    <circle cx="46" cy="176" r="3.5"/>
+    <circle cx="196" cy="40" r="3"/>
+    <circle cx="76" cy="36" r="3"/>
+  </g>
+  <!-- Green elf tunic & jagged red collar -->
+  <path d="M50 256 C54 200 82 180 128 180 C174 180 202 200 206 256 Z" fill="url(#c08_hat)"/>
+  <path d="M76 188 L90 218 L110 198 L128 224 L146 198 L166 218 L180 188 Q128 176 76 188 Z" fill="url(#c08_red)"/>
+  <circle cx="90" cy="218" r="4" fill="#f7cf54"/>
+  <circle cx="128" cy="224" r="4.5" fill="#f7cf54"/>
+  <circle cx="166" cy="218" r="4" fill="#f7cf54"/>
+  <!-- Neck -->
+  <rect x="115" y="168" width="26" height="22" rx="10" fill="#e3ab86"/>
+  <!-- Pointed elf ears -->
+  <path d="M72 116 L40 112 Q46 134 72 138 Z" fill="#f2bd99"/>
+  <path d="M68 121 L49 118 Q54 130 68 132 Z" fill="#e09c77"/>
+  <path d="M184 116 L216 112 Q210 134 184 138 Z" fill="#f2bd99"/>
+  <path d="M188 121 L207 118 Q202 130 188 132 Z" fill="#e09c77"/>
+  <!-- Head -->
+  <ellipse cx="128" cy="125" rx="59" ry="55" fill="url(#c08_skin)"/>
+  <!-- Tousled ginger bangs -->
+  <path d="M69 116 C68 88 94 78 128 78 C162 78 188 88 187 116 C176 98 164 94 152 104 C140 90 124 106 110 96 C96 106 82 96 69 116 Z" fill="url(#c08_hair)"/>
+  <!-- Cheek blush -->
+  <ellipse cx="87" cy="138" rx="11" ry="6.5" fill="#f2777f" opacity="0.44"/>
+  <ellipse cx="169" cy="138" rx="11" ry="6.5" fill="#f2777f" opacity="0.44"/>
+  <!-- Eyebrows -->
+  <path d="M95 109 Q104 104 113 108" fill="none" stroke="#853214" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M143 108 Q152 104 161 109" fill="none" stroke="#853214" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <ellipse cx="104" cy="124" rx="7.2" ry="9" fill="#261714"/>
+  <circle cx="101.5" cy="120" r="3" fill="#ffffff"/>
+  <circle cx="107" cy="128" r="1.3" fill="#ffffff"/>
+  <ellipse cx="152" cy="124" rx="7.2" ry="9" fill="#261714"/>
+  <circle cx="149.5" cy="120" r="3" fill="#ffffff"/>
+  <circle cx="155" cy="128" r="1.3" fill="#ffffff"/>
+  <!-- Nose & playful smile -->
+  <path d="M125 134 Q128 137 131 134" fill="none" stroke="#d4936e" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M113 145 Q128 159 143 145" fill="none" stroke="#5e2422" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Green pointed elf hat -->
+  <path d="M68 84 C74 42 104 22 142 26 C172 30 188 46 198 64 C180 62 166 56 158 66 C160 76 172 82 188 84 Z" fill="url(#c08_hat)"/>
+  <path d="M96 44 Q126 32 158 40" fill="none" stroke="#6ee093" stroke-width="3.8" stroke-linecap="round" opacity="0.45"/>
+  <!-- Red zigzag elf hat brim -->
+  <path d="M64 86 Q128 68 192 86 L186 98 L168 87 L150 98 L128 86 L106 98 L88 87 L70 98 Z" fill="url(#c08_red)"/>
+  <!-- Golden bell on hat tip -->
+  <circle cx="198" cy="68" r="11" fill="url(#c08_bell)"/>
+  <path d="M191 71 Q198 75 205 71" fill="none" stroke="#784d08" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="198" cy="73" r="2.2" fill="#784d08"/>
+  <circle cx="194" cy="64" r="3" fill="#ffffff" opacity="0.75"/>
+</svg>

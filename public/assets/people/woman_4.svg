@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" width="200" height="400">
+  <defs>
+    <linearGradient id="w4_veil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf9f1"/>
+      <stop offset="45%" stop-color="#f1ebe0"/>
+      <stop offset="82%" stop-color="#ded6c9"/>
+      <stop offset="100%" stop-color="#ccc3b5"/>
+    </linearGradient>
+    <linearGradient id="w4_veil_sh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c4bab0" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#f7f2e8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#c4bab0" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="w4_veil_in" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8c8278"/>
+      <stop offset="55%" stop-color="#a89e92"/>
+      <stop offset="100%" stop-color="#786d64"/>
+    </linearGradient>
+    <linearGradient id="w4_mantle_l" x1="0" y1="0" x2="1" y2="0.15">
+      <stop offset="0%" stop-color="#3c5778"/>
+      <stop offset="28%" stop-color="#6888ac"/>
+      <stop offset="58%" stop-color="#516f92"/>
+      <stop offset="88%" stop-color="#3a5473"/>
+      <stop offset="100%" stop-color="#2c415c"/>
+    </linearGradient>
+    <linearGradient id="w4_mantle_r" x1="1" y1="0" x2="0" y2="0.15">
+      <stop offset="0%" stop-color="#3c5778"/>
+      <stop offset="28%" stop-color="#6888ac"/>
+      <stop offset="58%" stop-color="#516f92"/>
+      <stop offset="88%" stop-color="#3a5473"/>
+      <stop offset="100%" stop-color="#2c415c"/>
+    </linearGradient>
+    <linearGradient id="w4_mantle_hi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9cb7d4" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#83a1c2" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6c8bad" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="w4_mantle_in" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#26384f"/>
+      <stop offset="100%" stop-color="#1f2e42"/>
+    </linearGradient>
+    <linearGradient id="w4_dress" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3427"/>
+      <stop offset="22%" stop-color="#a84f3d"/>
+      <stop offset="50%" stop-color="#c9725a"/>
+      <stop offset="78%" stop-color="#a84f3d"/>
+      <stop offset="100%" stop-color="#7c3427"/>
+    </linearGradient>
+    <linearGradient id="w4_dress_v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cf7d65" stop-opacity="0.35"/>
+      <stop offset="35%" stop-color="#b05642" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#5e241b" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="w4_sash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e3024"/>
+      <stop offset="55%" stop-color="#522219"/>
+      <stop offset="100%" stop-color="#3f1a13"/>
+    </linearGradient>
+    <linearGradient id="w4_sleeve_l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cc7962"/>
+      <stop offset="55%" stop-color="#ae5340"/>
+      <stop offset="100%" stop-color="#783024"/>
+    </linearGradient>
+    <linearGradient id="w4_sleeve_r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cc7962"/>
+      <stop offset="55%" stop-color="#ae5340"/>
+      <stop offset="100%" stop-color="#783024"/>
+    </linearGradient>
+    <radialGradient id="w4_skin" cx="0.5" cy="0.42" r="0.58">
+      <stop offset="0%" stop-color="#965e40"/>
+      <stop offset="58%" stop-color="#75432b"/>
+      <stop offset="100%" stop-color="#512a19"/>
+    </radialGradient>
+    <linearGradient id="w4_neck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#452314"/>
+      <stop offset="48%" stop-color="#6b3c25"/>
+      <stop offset="100%" stop-color="#7c482e"/>
+    </linearGradient>
+    <radialGradient id="w4_hand" cx="0.5" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#996143"/>
+      <stop offset="60%" stop-color="#74422a"/>
+      <stop offset="100%" stop-color="#502a19"/>
+    </radialGradient>
+    <linearGradient id="w4_hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b261d"/>
+      <stop offset="45%" stop-color="#251610"/>
+      <stop offset="100%" stop-color="#1a0f0b"/>
+    </linearGradient>
+    <radialGradient id="w4_blush" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#c95d54" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#b54c45" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a8433c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Sandals peeking at bottom (soles touch y = 392) -->
+    <g id="w4_feet">
+      <path d="M78 389 Q88 392.4 98 389 L97 385.5 Q88 387.5 79 385.5 Z" fill="#4f2c1b" stroke="#3b2414" stroke-width="2.5"/>
+      <path d="M80 386.5 C81 381 85 379 89 379.5 C94 380 96 382 96.5 386.5 Q88 388.5 80 386.5 Z" fill="#6d3d26" stroke="#3b2414" stroke-width="2.2"/>
+      <path d="M81 385 Q88 382.5 95.5 385" fill="none" stroke="#4a2818" stroke-width="2"/>
+      <path d="M102 389 Q112 392.4 122 389 L121 385.5 Q112 387.5 103 385.5 Z" fill="#4f2c1b" stroke="#3b2414" stroke-width="2.5"/>
+      <path d="M103.5 386.5 C104 382 106 380 111 379.5 C115 379 119 381 120 386.5 Q112 388.5 103.5 386.5 Z" fill="#6d3d26" stroke="#3b2414" stroke-width="2.2"/>
+      <path d="M104.5 385 Q112 382.5 119 385" fill="none" stroke="#4a2818" stroke-width="2"/>
+    </g>
+
+    <!-- Back interior of mantle peeking behind skirt hem -->
+    <path d="M46 352 L66 352 L66 388 Q55 391 46 387 Z" fill="url(#w4_mantle_in)"/>
+    <path d="M154 352 L134 352 L134 388 Q145 391 154 387 Z" fill="url(#w4_mantle_in)"/>
+
+    <!-- Rust-red / terracotta long dress -->
+    <g id="w4_dress_group">
+      <path d="M68 134 Q100 144 132 134 L140 238 C144 290 147 342 147 385 Q100 391.5 53 385 C53 342 56 290 60 238 Z" fill="url(#w4_dress)" stroke="#3b2414" stroke-width="2.7"/>
+      <path d="M68 134 Q100 144 132 134 L140 238 C144 290 147 342 147 385 Q100 391.5 53 385 C53 342 56 290 60 238 Z" fill="url(#w4_dress_v)"/>
+      <!-- Soft vertical skirt fold highlights and shadows -->
+      <path d="M90 248 C88 296 86 344 85 386 C92 388 108 388 115 386 C114 344 112 296 110 248 Z" fill="#d98971" opacity="0.22"/>
+      <path d="M77 246 C74 295 70 342 68 385 L75 386 C77 344 80 296 82 247 Z" fill="#6b281d" opacity="0.28"/>
+      <path d="M123 246 C126 295 130 342 132 385 L125 386 C123 344 120 296 118 247 Z" fill="#6b281d" opacity="0.28"/>
+      <path d="M96 250 C95 298 94 345 94 386 L98 386.5 C98 345 98.5 298 99 250 Z" fill="#6b281d" opacity="0.16"/>
+      <!-- Gentle dress fold lines -->
+      <path d="M79 248 C76 294 73 340 71 382" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.45"/>
+      <path d="M92 250 C90 296 89 342 89 384" fill="none" stroke="#3b2414" stroke-width="1.4" opacity="0.35"/>
+      <path d="M108 250 C110 296 111 342 111 384" fill="none" stroke="#3b2414" stroke-width="1.4" opacity="0.35"/>
+      <path d="M121 248 C124 294 127 340 129 382" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.45"/>
+      <!-- Soft bodice folds above hands (clear center for candle) -->
+      <path d="M84 146 C83 162 84 176 86 188" fill="none" stroke="#3b2414" stroke-width="1.4" opacity="0.3"/>
+      <path d="M116 146 C117 162 116 176 114 188" fill="none" stroke="#3b2414" stroke-width="1.4" opacity="0.3"/>
+      <!-- Neckline trim -->
+      <path d="M82 133 Q100 144 118 133" fill="none" stroke="#d98a73" stroke-width="1.8" opacity="0.65"/>
+      <!-- Waist sash -->
+      <path d="M64 233 Q100 241 136 233 L135 243 Q100 250 65 243 Z" fill="url(#w4_sash)" stroke="#3b2414" stroke-width="2.2"/>
+      <path d="M69 237 Q100 244 131 237" fill="none" stroke="#8f4536" stroke-width="1.4" opacity="0.5"/>
+    </g>
+
+    <!-- Classic blue mantle (left and right draped sides) -->
+    <g id="w4_mantle_group">
+      <!-- Left mantle panel -->
+      <path d="M74 134 C58 136 47 148 44 170 C40 202 38 256 37 315 C36 350 36 374 37 387.5 Q50 392 64 388.5 C67 344 68 292 67 244 C66 232 61 224 58 214 C55 202 57 186 63 174 C68 162 74 148 76 136 Z" fill="url(#w4_mantle_l)" stroke="#3b2414" stroke-width="2.7"/>
+      <path d="M51 162 C46 208 45 278 46 378 C51 380 56 378 57 374 C56 290 56 226 57 166 Z" fill="url(#w4_mantle_hi)"/>
+      <path d="M46 184 C43 242 42 314 43 383" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.45"/>
+      <path d="M56 228 C57 282 57 336 55 385" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.48"/>
+
+      <!-- Right mantle panel -->
+      <path d="M126 134 C142 136 153 148 156 170 C160 202 162 256 163 315 C164 350 164 374 163 387.5 Q150 392 136 388.5 C133 344 132 292 133 244 C134 232 139 224 142 214 C145 202 143 186 137 174 C132 162 126 148 124 136 Z" fill="url(#w4_mantle_r)" stroke="#3b2414" stroke-width="2.7"/>
+      <path d="M149 162 C154 208 155 278 154 378 C149 380 144 378 143 374 C144 290 144 226 143 166 Z" fill="url(#w4_mantle_hi)"/>
+      <path d="M154 184 C157 242 158 314 157 383" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.45"/>
+      <path d="M144 228 C143 282 143 336 145 385" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.48"/>
+    </g>
+
+    <!-- Terracotta dress sleeves emerging from mantle toward clasped hands -->
+    <g id="w4_sleeves">
+      <!-- Left sleeve -->
+      <path d="M58 184 C68 187 80 201 90 211 L90 231 C75 233 58 228 54 216 C51 205 53 192 58 184 Z" fill="url(#w4_sleeve_l)" stroke="#3b2414" stroke-width="2.6"/>
+      <path d="M60 190 C69 194 79 205 87 213" fill="none" stroke="#de917a" stroke-width="2" opacity="0.55"/>
+      <path d="M61 215 C70 219 79 221 87 221" fill="none" stroke="#3b2414" stroke-width="1.5" opacity="0.45"/>
+      <path d="M84 210 C82 217 82 224 85 231" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.55"/>
+
+      <!-- Right sleeve -->
+      <path d="M142 184 C132 187 120 201 110 211 L110 231 C125 233 142 228 146 216 C149 205 147 192 142 184 Z" fill="url(#w4_sleeve_r)" stroke="#3b2414" stroke-width="2.6"/>
+      <path d="M140 190 C131 194 121 205 113 213" fill="none" stroke="#de917a" stroke-width="2" opacity="0.55"/>
+      <path d="M139 215 C130 219 121 221 113 221" fill="none" stroke="#3b2414" stroke-width="1.5" opacity="0.45"/>
+      <path d="M116 210 C118 217 118 224 115 231" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.55"/>
+
+      <!-- Subtle blue mantle drape overlap at outer upper sleeve -->
+      <path d="M61 174 C52 182 48 197 51 213 C53 202 56 190 62 183 Z" fill="#4c6a8d" stroke="#3b2414" stroke-width="2.2"/>
+      <path d="M139 174 C148 182 152 197 149 213 C147 202 144 190 138 183 Z" fill="#4c6a8d" stroke="#3b2414" stroke-width="2.2"/>
+    </g>
+
+    <!-- Prayer hands centered at (100, 212), width 30 (x 85..115) -->
+    <g id="w4_hands">
+      <path d="M100 192 C95.5 192 91.5 197 88.5 205 C85.5 212 85 218.5 86.5 224.5 C88.2 229.5 93.5 232 100 232 Z" fill="url(#w4_hand)" stroke="#3b2414" stroke-width="2.5"/>
+      <path d="M100 192 C104.5 192 108.5 197 111.5 205 C114.5 212 115 218.5 113.5 224.5 C111.8 229.5 106.5 232 100 232 Z" fill="url(#w4_hand)" stroke="#3b2414" stroke-width="2.5"/>
+      <!-- Warm knuckle highlights -->
+      <path d="M97 197 C93.5 202 91 209 90.5 217" fill="none" stroke="#ad7252" stroke-width="1.8" opacity="0.55"/>
+      <path d="M103 197 C106.5 202 109 209 109.5 217" fill="none" stroke="#ad7252" stroke-width="1.8" opacity="0.55"/>
+      <!-- Finger & thumb contours -->
+      <path d="M92.5 204 C94.5 205 97 205.5 99 205.5" fill="none" stroke="#3b2414" stroke-width="1.3" opacity="0.5"/>
+      <path d="M107.5 204 C105.5 205 103 205.5 101 205.5" fill="none" stroke="#3b2414" stroke-width="1.3" opacity="0.5"/>
+      <path d="M99.5 207 C95.5 209 93.5 215 94.5 222 C95.5 226 97.5 228 99.8 228.5" fill="none" stroke="#3b2414" stroke-width="1.5" opacity="0.65"/>
+      <path d="M100.5 207 C104.5 209 106.5 215 105.5 222 C104.5 226 102.5 228 100.2 228.5" fill="none" stroke="#3b2414" stroke-width="1.5" opacity="0.65"/>
+      <path d="M100 193 L100 231" fill="none" stroke="#3b2414" stroke-width="2"/>
+    </g>
+
+    <!-- Veil interior shadow behind head and neck -->
+    <path d="M64 136 C60 95 62 40 100 24 C138 40 140 95 136 136 Q100 144 64 136 Z" fill="url(#w4_veil_in)"/>
+
+    <!-- Neck -->
+    <path d="M89 109 L89 133 Q100 141 111 133 L111 109 Z" fill="url(#w4_neck)" stroke="#3b2414" stroke-width="2.4"/>
+
+    <!-- Back hair mass inside veil -->
+    <path d="M68 106 C65 68 72 30 100 28 C128 30 135 68 132 106 C125 112 118 112 114 106 L86 106 C82 112 75 112 68 106 Z" fill="url(#w4_hair)" stroke="#3b2414" stroke-width="2.2"/>
+
+    <!-- Face (centered at (100, 84), width 52: x 74..126) -->
+    <g id="w4_face">
+      <path d="M74 79 C74 56 85 48 100 48 C115 48 126 56 126 79 C126 98 115 114 100 115 C85 114 74 98 74 79 Z" fill="url(#w4_skin)" stroke="#3b2414" stroke-width="2.5"/>
+      <!-- Soft warm highlight on forehead and nose bridge -->
+      <ellipse cx="100" cy="65" rx="11" ry="6.5" fill="#b07655" opacity="0.22"/>
+      <ellipse cx="100" cy="84" rx="2.6" ry="5.5" fill="#b07655" opacity="0.24"/>
+      <!-- Rosy cheeks -->
+      <ellipse cx="82.5" cy="91.5" rx="7.5" ry="4.8" fill="url(#w4_blush)"/>
+      <ellipse cx="117.5" cy="91.5" rx="7.5" ry="4.8" fill="url(#w4_blush)"/>
+      <!-- Eyebrows -->
+      <path d="M83 72.5 Q89 69.5 94.5 72" fill="none" stroke="#24120b" stroke-width="2"/>
+      <path d="M105.5 72 Q111 69.5 117 72.5" fill="none" stroke="#24120b" stroke-width="2"/>
+      <!-- Eyes -->
+      <ellipse cx="89" cy="80.5" rx="4.4" ry="3.3" fill="#f5ece1"/>
+      <circle cx="89.3" cy="80.6" r="2.6" fill="#26130b"/>
+      <circle cx="88.1" cy="79.5" r="0.95" fill="#fff8ee"/>
+      <path d="M83.8 80 Q89 75.6 94.2 80" fill="none" stroke="#3b2414" stroke-width="2.1"/>
+      <path d="M85.2 82.8 Q89 84.4 92.8 82.8" fill="none" stroke="#3b2414" stroke-width="1.1" opacity="0.45"/>
+
+      <ellipse cx="111" cy="80.5" rx="4.4" ry="3.3" fill="#f5ece1"/>
+      <circle cx="110.7" cy="80.6" r="2.6" fill="#26130b"/>
+      <circle cx="109.6" cy="79.5" r="0.95" fill="#fff8ee"/>
+      <path d="M105.8 80 Q111 75.6 116.2 80" fill="none" stroke="#3b2414" stroke-width="2.1"/>
+      <path d="M107.2 82.8 Q111 84.4 114.8 82.8" fill="none" stroke="#3b2414" stroke-width="1.1" opacity="0.45"/>
+
+      <!-- Nose -->
+      <path d="M97.6 90.2 Q100 92.5 102.4 90.2" fill="none" stroke="#3b2414" stroke-width="1.6" opacity="0.72"/>
+      <!-- Calm friendly smile -->
+      <path d="M93.5 99.6 Q100 104.2 106.5 99.6 Q100 101.4 93.5 99.6 Z" fill="#994b40" opacity="0.72"/>
+      <path d="M93 99.2 Q100 103.8 107 99.2" fill="none" stroke="#3b2414" stroke-width="1.8"/>
+      <path d="M97.2 103.4 Q100 104.5 102.8 103.4" fill="none" stroke="#ab6b4f" stroke-width="1.2" opacity="0.6"/>
+    </g>
+
+    <!-- Front dark hair waves under the veil -->
+    <g id="w4_hair_front">
+      <path d="M100 49 C92 50 81 56 75 69 C73 74 73 83 74 91 C69 83 68 65 73 49 C79 35 91 30 100 31 Z" fill="url(#w4_hair)" stroke="#3b2414" stroke-width="2.1"/>
+      <path d="M100 49 C108 50 119 56 125 69 C127 74 127 83 126 91 C131 83 132 65 127 49 C121 35 109 30 100 31 Z" fill="url(#w4_hair)" stroke="#3b2414" stroke-width="2.1"/>
+      <path d="M95 40 C86 43 79 50 75 61" fill="none" stroke="#523729" stroke-width="1.7" opacity="0.6"/>
+      <path d="M105 40 C114 43 121 50 125 61" fill="none" stroke="#523729" stroke-width="1.7" opacity="0.6"/>
+    </g>
+
+    <!-- White veil draping from y = 14 over head and shoulders -->
+    <g id="w4_veil_group">
+      <path d="M100 14.5 C75 14.5 59 32 57 64 C55 92 53 115 47 139 C44 151 45 161 51 166.5 C58 171.5 69 169 76 161 C81 155 82 146 79 136 C75 123 72 108 71 90 C70 61 76 34 100 30 C124 34 130 61 129 90 C128 108 125 123 121 136 C118 146 119 155 124 161 C131 169 142 171.5 149 166.5 C155 161 156 151 153 139 C147 115 145 92 143 64 C141 32 125 14.5 100 14.5 Z" fill="url(#w4_veil)" stroke="#3b2414" stroke-width="2.7"/>
+      <path d="M100 14.5 C75 14.5 59 32 57 64 C55 92 53 115 47 139 C44 151 45 161 51 166.5 C58 171.5 69 169 76 161 C81 155 82 146 79 136 C75 123 72 108 71 90 C70 61 76 34 100 30 C124 34 130 61 129 90 C128 108 125 123 121 136 C118 146 119 155 124 161 C131 169 142 171.5 149 166.5 C155 161 156 151 153 139 C147 115 145 92 143 64 C141 32 125 14.5 100 14.5 Z" fill="url(#w4_veil_sh)"/>
+      <!-- Soft sunlit highlight on top of veil -->
+      <path d="M76 26 Q100 18.5 124 26" fill="none" stroke="#ffffff" stroke-width="2.6" opacity="0.72"/>
+      <!-- Soft veil folds over head and shoulders -->
+      <path d="M64 78 C62 106 59 132 54 156" fill="none" stroke="#3b2414" stroke-width="1.5" opacity="0.38"/>
+      <path d="M68 108 C67 128 65 146 63 161" fill="none" stroke="#3b2414" stroke-width="1.4" opacity="0.32"/>
+      <path d="M136 78 C138 106 141 132 146 156" fill="none" stroke="#3b2414" stroke-width="1.5" opacity="0.38"/>
+      <path d="M132 108 C133 128 135 146 137 161" fill="none" stroke="#3b2414" stroke-width="1.4" opacity="0.32"/>
+      <!-- Subtle inner rim highlight framing face -->
+      <path d="M74 52 C78 36 87 30 100 28 C113 30 122 36 126 52" fill="none" stroke="#fffcf6" stroke-width="1.6" opacity="0.65"/>
+    </g>
+  </g>
+</svg>

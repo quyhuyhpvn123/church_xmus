@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Choir boy with neat hair, white surplice, red collar and bow -->
+  <defs>
+    <radialGradient id="c05_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#8c2334"/>
+      <stop offset="62%" stop-color="#57121f"/>
+      <stop offset="100%" stop-color="#2e070f"/>
+    </radialGradient>
+    <radialGradient id="c05_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#b57753"/>
+      <stop offset="72%" stop-color="#945b3a"/>
+      <stop offset="100%" stop-color="#754328"/>
+    </radialGradient>
+    <linearGradient id="c05_surplice" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e3e8f2"/>
+    </linearGradient>
+    <linearGradient id="c05_red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e63042"/>
+      <stop offset="100%" stop-color="#a81827"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c05_bg)"/>
+  <g opacity="0.24" fill="#ffe5a3">
+    <circle cx="52" cy="78" r="4"/>
+    <circle cx="204" cy="80" r="4"/>
+    <circle cx="74" cy="40" r="3"/>
+    <circle cx="182" cy="40" r="3"/>
+    <circle cx="212" cy="170" r="3.5"/>
+    <circle cx="44" cy="170" r="3.5"/>
+  </g>
+  <!-- Red choir cassock base & white pleated surplice -->
+  <path d="M48 256 C52 200 80 180 128 180 C176 180 204 200 208 256 Z" fill="url(#c05_red)"/>
+  <path d="M54 256 C58 206 84 186 128 186 C172 186 198 206 202 256 Z" fill="url(#c05_surplice)"/>
+  <!-- Pleat shadows -->
+  <path d="M90 198 L82 256 M112 204 L108 256 M144 204 L148 256 M166 198 L174 256" stroke="#cdd6e6" stroke-width="3" stroke-linecap="round"/>
+  <!-- Neck -->
+  <rect x="114" y="166" width="28" height="24" rx="11" fill="#754328"/>
+  <!-- Red collar & choir bow -->
+  <path d="M98 182 Q128 202 158 182 L154 196 Q128 212 102 196 Z" fill="url(#c05_red)"/>
+  <path d="M128 197 L106 188 L108 207 Z" fill="#e63042"/>
+  <path d="M128 197 L150 188 L148 207 Z" fill="#e63042"/>
+  <path d="M123 200 L114 222 L124 218 Z" fill="#c41f30"/>
+  <path d="M133 200 L142 222 L132 218 Z" fill="#c41f30"/>
+  <circle cx="128" cy="197" r="6" fill="#ff5465"/>
+  <!-- Ears -->
+  <circle cx="67" cy="124" r="12" fill="#8f5737"/>
+  <circle cx="68" cy="124" r="6" fill="#754328"/>
+  <circle cx="189" cy="124" r="12" fill="#8f5737"/>
+  <circle cx="188" cy="124" r="6" fill="#754328"/>
+  <!-- Neat dark hair -->
+  <path d="M66 116 C64 68 90 48 128 48 C166 48 192 68 190 116 Z" fill="#211614"/>
+  <!-- Head -->
+  <ellipse cx="128" cy="122" rx="60" ry="56" fill="url(#c05_skin)"/>
+  <!-- Neat hairline & subtle shine -->
+  <path d="M70 108 C72 72 96 54 128 54 C160 54 184 72 186 108 C174 88 154 78 128 78 C102 78 82 88 70 108 Z" fill="#211614"/>
+  <path d="M98 64 Q128 56 158 64" fill="none" stroke="#453330" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <!-- Cheek blush -->
+  <ellipse cx="87" cy="136" rx="11.5" ry="6.5" fill="#de645b" opacity="0.4"/>
+  <ellipse cx="169" cy="136" rx="11.5" ry="6.5" fill="#de645b" opacity="0.4"/>
+  <!-- Eyebrows -->
+  <path d="M95 106 Q104 101 113 105" fill="none" stroke="#1f1311" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M143 105 Q152 101 161 106" fill="none" stroke="#1f1311" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <ellipse cx="104" cy="121" rx="7.5" ry="9.2" fill="#1a100e"/>
+  <circle cx="101" cy="117" r="3" fill="#ffffff"/>
+  <circle cx="107" cy="125" r="1.4" fill="#ffffff"/>
+  <ellipse cx="152" cy="121" rx="7.5" ry="9.2" fill="#1a100e"/>
+  <circle cx="149" cy="117" r="3" fill="#ffffff"/>
+  <circle cx="155" cy="125" r="1.4" fill="#ffffff"/>
+  <!-- Nose & joyful singing smile -->
+  <path d="M124 132 Q128 136 132 132" fill="none" stroke="#6b3c23" stroke-width="3" stroke-linecap="round"/>
+  <path d="M113 144 Q128 162 143 144 Q128 147 113 144 Z" fill="#6b1d22"/>
+  <ellipse cx="128" cy="153" rx="7.5" ry="4" fill="#e86f76"/>
+  <path d="M112 143 Q128 148 144 143" fill="none" stroke="#3d1715" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Smiling Catholic nun with black-and-white veil -->
+  <defs>
+    <radialGradient id="c04_bg" cx="50%" cy="44%" r="65%">
+      <stop offset="0%" stop-color="#35427d"/>
+      <stop offset="62%" stop-color="#1e254d"/>
+      <stop offset="100%" stop-color="#10142e"/>
+    </radialGradient>
+    <radialGradient id="c04_glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ffe8a8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffe8a8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c04_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#e8b38b"/>
+      <stop offset="75%" stop-color="#d2966c"/>
+      <stop offset="100%" stop-color="#ba7c54"/>
+    </radialGradient>
+    <linearGradient id="c04_veil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#323542"/>
+      <stop offset="60%" stop-color="#1e2029"/>
+      <stop offset="100%" stop-color="#12131a"/>
+    </linearGradient>
+    <linearGradient id="c04_white" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e4e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c04_bg)"/>
+  <circle cx="128" cy="118" r="108" fill="url(#c04_glow)"/>
+  <g opacity="0.3" fill="#fff0b8">
+    <circle cx="52" cy="76" r="4"/>
+    <circle cx="204" cy="76" r="4"/>
+    <circle cx="128" cy="22" r="3"/>
+    <circle cx="44" cy="156" r="3"/>
+    <circle cx="212" cy="156" r="3"/>
+  </g>
+  <!-- Outer black veil draping to shoulders -->
+  <path d="M56 124 C56 64 84 36 128 36 C172 36 200 64 200 124 L214 256 L42 256 Z" fill="url(#c04_veil)"/>
+  <path d="M84 52 Q128 38 172 52" fill="none" stroke="#575d73" stroke-width="3.5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Black habit shoulders -->
+  <path d="M50 256 C54 204 82 184 128 184 C174 184 202 204 206 256 Z" fill="#181922"/>
+  <!-- White wimple / collar -->
+  <path d="M82 178 C84 208 104 222 128 222 C152 222 172 208 174 178 L162 172 L94 172 Z" fill="url(#c04_white)"/>
+  <!-- White coif framing face -->
+  <ellipse cx="128" cy="118" rx="64" ry="62" fill="url(#c04_white)"/>
+  <!-- Black veil front fold over top of coif -->
+  <path d="M62 118 C64 68 90 48 128 48 C166 48 192 68 194 118 C186 84 162 66 128 66 C94 66 70 84 62 118 Z" fill="url(#c04_veil)"/>
+  <!-- White headband strip -->
+  <path d="M72 96 C82 72 104 64 128 64 C152 64 174 72 184 96 C168 82 148 76 128 76 C108 76 88 82 72 96 Z" fill="#ffffff"/>
+  <!-- Face -->
+  <ellipse cx="128" cy="122" rx="54" ry="52" fill="url(#c04_skin)"/>
+  <!-- Cheek blush -->
+  <ellipse cx="90" cy="134" rx="11" ry="6.5" fill="#e87474" opacity="0.4"/>
+  <ellipse cx="166" cy="134" rx="11" ry="6.5" fill="#e87474" opacity="0.4"/>
+  <!-- Gentle eyebrows -->
+  <path d="M97 106 Q105 101 113 106" fill="none" stroke="#42261a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M143 106 Q151 101 159 106" fill="none" stroke="#42261a" stroke-width="3" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <ellipse cx="105" cy="120" rx="7" ry="8.8" fill="#241612"/>
+  <circle cx="102.5" cy="116.5" r="2.8" fill="#ffffff"/>
+  <circle cx="107.5" cy="123.5" r="1.2" fill="#ffffff"/>
+  <ellipse cx="151" cy="120" rx="7" ry="8.8" fill="#241612"/>
+  <circle cx="148.5" cy="116.5" r="2.8" fill="#ffffff"/>
+  <circle cx="153.5" cy="123.5" r="1.2" fill="#ffffff"/>
+  <!-- Nose & warm serene smile -->
+  <path d="M125 131 Q128 134 131 131" fill="none" stroke="#ad6f49" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M113 142 Q128 156 143 142" fill="none" stroke="#5e2422" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Delicate golden cross pendant -->
+  <path d="M116 218 L128 228 L140 218" fill="none" stroke="#f2cc68" stroke-width="2"/>
+  <rect x="126" y="226" width="4" height="16" rx="1.5" fill="#f2cc68"/>
+  <rect x="121.5" y="230.5" width="13" height="3.8" rx="1.5" fill="#f2cc68"/>
+</svg>

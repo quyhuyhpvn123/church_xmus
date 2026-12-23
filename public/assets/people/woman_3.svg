@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" width="200" height="400">
+  <defs>
+    <linearGradient id="w3_mantle_back" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#182a45"/>
+      <stop offset="100%" stop-color="#0f1c30"/>
+    </linearGradient>
+    <linearGradient id="w3_mantle_l" x1="5%" y1="8%" x2="95%" y2="85%">
+      <stop offset="0%" stop-color="#486a96"/>
+      <stop offset="32%" stop-color="#2d4971"/>
+      <stop offset="72%" stop-color="#1d3252"/>
+      <stop offset="100%" stop-color="#274166"/>
+    </linearGradient>
+    <linearGradient id="w3_mantle_r" x1="95%" y1="8%" x2="5%" y2="85%">
+      <stop offset="0%" stop-color="#42638d"/>
+      <stop offset="34%" stop-color="#294369"/>
+      <stop offset="74%" stop-color="#192c49"/>
+      <stop offset="100%" stop-color="#243c5e"/>
+    </linearGradient>
+    <linearGradient id="w3_mantle_fold" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#101d33" stop-opacity="0.62"/>
+      <stop offset="70%" stop-color="#13233d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#101d33" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="w3_mantle_hi" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#7c9ec7" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#5e82ad" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#5e82ad" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="w3_dress_skirt" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#cf765f"/>
+      <stop offset="35%" stop-color="#ba5d48"/>
+      <stop offset="75%" stop-color="#9a4333"/>
+      <stop offset="100%" stop-color="#7c3225"/>
+    </linearGradient>
+    <linearGradient id="w3_dress_bodice" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#d67f68"/>
+      <stop offset="50%" stop-color="#bc5e49"/>
+      <stop offset="100%" stop-color="#943f30"/>
+    </linearGradient>
+    <linearGradient id="w3_dress_sleeve_l" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#d8826b"/>
+      <stop offset="52%" stop-color="#b95b46"/>
+      <stop offset="100%" stop-color="#873729"/>
+    </linearGradient>
+    <linearGradient id="w3_dress_sleeve_r" x1="90%" y1="0%" x2="10%" y2="100%">
+      <stop offset="0%" stop-color="#d27b64"/>
+      <stop offset="52%" stop-color="#b35642"/>
+      <stop offset="100%" stop-color="#823427"/>
+    </linearGradient>
+    <linearGradient id="w3_dress_hi" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#f2b59c" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#e3967d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="w3_dress_sh" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#5c2016" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#5c2016" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="w3_veil_back" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#c4bab0"/>
+      <stop offset="100%" stop-color="#9f9488"/>
+    </linearGradient>
+    <linearGradient id="w3_veil_main" x1="18%" y1="5%" x2="82%" y2="95%">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="32%" stop-color="#f5eee2"/>
+      <stop offset="72%" stop-color="#e2d8c8"/>
+      <stop offset="100%" stop-color="#cfc3b2"/>
+    </linearGradient>
+    <linearGradient id="w3_veil_sh" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#9e9182" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9e9182" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="w3_skin_face" cx="47%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#fff0e2"/>
+      <stop offset="56%" stop-color="#f8d4ba"/>
+      <stop offset="100%" stop-color="#e4b393"/>
+    </radialGradient>
+    <linearGradient id="w3_skin_neck" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#d49d7e"/>
+      <stop offset="45%" stop-color="#f2c8ac"/>
+      <stop offset="100%" stop-color="#e2ae8e"/>
+    </linearGradient>
+    <linearGradient id="w3_skin_hand" x1="25%" y1="5%" x2="75%" y2="95%">
+      <stop offset="0%" stop-color="#fee6d2"/>
+      <stop offset="55%" stop-color="#f3c7a9"/>
+      <stop offset="100%" stop-color="#d8a585"/>
+    </linearGradient>
+    <radialGradient id="w3_cheek" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e88777" stop-opacity="0.54"/>
+      <stop offset="65%" stop-color="#e88777" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e88777" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="w3_hair" x1="20%" y1="5%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#c45d33"/>
+      <stop offset="45%" stop-color="#993f20"/>
+      <stop offset="100%" stop-color="#692612"/>
+    </linearGradient>
+    <linearGradient id="w3_hair_hi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e38654" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#c45d33" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="w3_sandal" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#9c6540"/>
+      <stop offset="55%" stop-color="#6d4125"/>
+      <stop offset="100%" stop-color="#4b2a16"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back lining of mantle behind lower hem -->
+  <path d="M 56 238 L 144 238 L 154 388 Q 100 392 46 388 Z" fill="url(#w3_mantle_back)"/>
+
+  <!-- Sandals peeking out under center hem (bottom resting at y = 392) -->
+  <g stroke="#3b2414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 387.5 C 80 382, 96 382, 96.5 387.5 C 96.5 390.5, 93 390.9, 88.2 390.9 C 83.4 390.9, 80 390.5, 80 387.5 Z" fill="url(#w3_sandal)"/>
+    <ellipse cx="88.2" cy="385.8" rx="5.8" ry="2.7" fill="url(#w3_skin_hand)" stroke-width="1.6"/>
+    <path d="M 82 387.5 Q 88.2 384.5 94.5 387.5" fill="none" stroke="#5b341c" stroke-width="2.1"/>
+
+    <path d="M 103.5 387.5 C 104 382, 120 382, 120 387.5 C 120 390.5, 116.6 390.9, 111.8 390.9 C 107 390.9, 103.5 390.5, 103.5 387.5 Z" fill="url(#w3_sandal)"/>
+    <ellipse cx="111.8" cy="385.8" rx="5.8" ry="2.7" fill="url(#w3_skin_hand)" stroke-width="1.6"/>
+    <path d="M 105.5 387.5 Q 111.8 384.5 118 387.5" fill="none" stroke="#5b341c" stroke-width="2.1"/>
+  </g>
+
+  <!-- Rust-red / terracotta long dress (skirt and bodice) -->
+  <g>
+    <path d="M 69 214 L 131 214 C 135 268, 139 332, 141 384 C 127 388, 114 385, 100 387 C 86 385, 73 388, 59 384 C 61 332, 65 268, 69 214 Z" fill="url(#w3_dress_skirt)" stroke="#3b2414" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Skirt soft shadows & highlights -->
+    <path d="M 73 222 C 85 234, 115 234, 127 222 L 128 248 C 112 242, 88 242, 72 248 Z" fill="url(#w3_dress_sh)"/>
+    <path d="M 96 234 C 98 286, 97 338, 95 385 L 105 385 C 103 338, 102 286, 104 234 Z" fill="url(#w3_dress_sh)" opacity="0.65"/>
+    <path d="M 81 242 C 84 292, 82 340, 78 382 L 90 383 C 92 338, 92 290, 91 242 Z" fill="url(#w3_dress_hi)"/>
+    <path d="M 109 242 C 108 290, 108 338, 110 383 L 122 382 C 118 340, 116 292, 119 242 Z" fill="url(#w3_dress_hi)" opacity="0.8"/>
+    <path d="M 67 224 L 77 224 C 75 280, 72 335, 69 384 L 60 383 C 62 330, 65 275, 67 224 Z" fill="url(#w3_dress_sh)" opacity="0.72"/>
+    <path d="M 133 224 L 123 224 C 125 280, 128 335, 131 384 L 140 383 C 138 330, 135 275, 133 224 Z" fill="url(#w3_dress_sh)" opacity="0.78"/>
+    <!-- Delicate skirt drapery ink lines -->
+    <path d="M 87 244 C 86 294, 83 342, 79 381" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.52"/>
+    <path d="M 100 242 C 100 294, 100 340, 100 383" fill="none" stroke="#3b2414" stroke-width="1.6" stroke-linecap="round" opacity="0.58"/>
+    <path d="M 113 244 C 114 294, 117 342, 121 381" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.52"/>
+    <path d="M 64 379 Q 100 384 136 379" fill="none" stroke="#5b2218" stroke-width="1.4" stroke-linecap="round" opacity="0.45"/>
+
+    <!-- Dress bodice -->
+    <path d="M 65 134 C 77 125, 123 125, 135 134 L 131 220 L 69 220 Z" fill="url(#w3_dress_bodice)" stroke="#3b2414" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M 86 138 C 92 162, 92 184, 90 206 L 110 206 C 108 184, 108 162, 114 138 Z" fill="url(#w3_dress_hi)" opacity="0.5"/>
+    <path d="M 83 128 Q 100 139 117 128" fill="none" stroke="#3b2414" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M 85 132 Q 100 142 115 132" fill="none" stroke="#783024" stroke-width="1.3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Deeper navy-blue mantle (left and right flowing panels) -->
+  <g>
+    <!-- Left mantle panel -->
+    <path d="M 78 130 C 66 131, 55 136, 49 148 C 42 164, 38 188, 36 214 C 34 268, 34 328, 36 385 C 43 391, 61 391.5, 74 386.5 C 72 332, 72 274, 74 222 C 74 186, 76 154, 78 130 Z" fill="url(#w3_mantle_l)" stroke="#3b2414" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 48 158 C 42 212, 41 294, 42 384 L 51 387 C 50 300, 50 218, 54 162 Z" fill="url(#w3_mantle_hi)"/>
+    <path d="M 55 170 C 51 232, 51 308, 52 386 L 62 387 C 60 310, 61 236, 64 172 Z" fill="url(#w3_mantle_fold)"/>
+    <path d="M 67 166 C 65 234, 65 312, 66 386 L 73 385 C 71 312, 71 236, 73 166 Z" fill="url(#w3_mantle_hi)" opacity="0.55"/>
+    <path d="M 50 228 C 48 282, 48 334, 48 386" fill="none" stroke="#3b2414" stroke-width="1.7" stroke-linecap="round" opacity="0.68"/>
+    <path d="M 62 232 C 61 286, 61 336, 62 386" fill="none" stroke="#3b2414" stroke-width="1.6" stroke-linecap="round" opacity="0.62"/>
+    <path d="M 73 142 C 71 174, 70 202, 71 226" fill="none" stroke="#3b2414" stroke-width="1.6" stroke-linecap="round" opacity="0.58"/>
+
+    <!-- Right mantle panel -->
+    <path d="M 122 130 C 134 131, 145 136, 151 148 C 158 164, 162 188, 164 214 C 166 268, 166 328, 164 385 C 157 391, 139 391.5, 126 386.5 C 128 332, 128 274, 126 222 C 126 186, 124 154, 122 130 Z" fill="url(#w3_mantle_r)" stroke="#3b2414" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 152 158 C 158 212, 159 294, 158 384 L 149 387 C 150 300, 150 218, 146 162 Z" fill="url(#w3_mantle_hi)" opacity="0.85"/>
+    <path d="M 145 170 C 149 232, 149 308, 148 386 L 138 387 C 140 310, 139 236, 136 172 Z" fill="url(#w3_mantle_fold)"/>
+    <path d="M 133 166 C 135 234, 135 312, 134 386 L 127 385 C 129 312, 129 236, 127 166 Z" fill="url(#w3_mantle_hi)" opacity="0.48"/>
+    <path d="M 150 228 C 152 282, 152 334, 152 386" fill="none" stroke="#3b2414" stroke-width="1.7" stroke-linecap="round" opacity="0.68"/>
+    <path d="M 138 232 C 139 286, 139 336, 138 386" fill="none" stroke="#3b2414" stroke-width="1.6" stroke-linecap="round" opacity="0.62"/>
+    <path d="M 127 142 C 129 174, 130 202, 129 226" fill="none" stroke="#3b2414" stroke-width="1.6" stroke-linecap="round" opacity="0.58"/>
+  </g>
+
+  <!-- Sleeves coming in from both sides + mantle elbow drapes -->
+  <g>
+    <!-- Rust-red inner sleeves meeting the wrists -->
+    <path d="M 52 200 C 64 196, 77 201, 88 209 L 87 226 C 75 232, 60 233, 49 227 C 46 218, 47 207, 52 200 Z" fill="url(#w3_dress_sleeve_l)" stroke="#3b2414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 56 204 C 66 202, 76 205, 85 211 L 84 217 C 75 212, 65 210, 56 211 Z" fill="url(#w3_dress_hi)" opacity="0.6"/>
+    <path d="M 53 221 C 63 225, 74 225, 85 221" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.58"/>
+    <path d="M 83 207 C 81 213, 81 220, 82 226" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.62"/>
+
+    <path d="M 148 200 C 136 196, 123 201, 112 209 L 113 226 C 125 232, 140 233, 151 227 C 154 218, 153 207, 148 200 Z" fill="url(#w3_dress_sleeve_r)" stroke="#3b2414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 144 204 C 134 202, 124 205, 115 211 L 116 217 C 125 212, 135 210, 144 211 Z" fill="url(#w3_dress_hi)" opacity="0.52"/>
+    <path d="M 147 221 C 137 225, 126 225, 115 221" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.58"/>
+    <path d="M 117 207 C 119 213, 119 220, 118 226" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.62"/>
+
+    <!-- Navy mantle outer arm/elbow cuff overlaps -->
+    <path d="M 49 156 C 42 174, 38 198, 39 224 C 44 234, 54 238, 63 232 C 58 222, 57 207, 61 196 C 55 184, 53 170, 49 156 Z" fill="url(#w3_mantle_l)" stroke="#3b2414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 46 184 C 44 200, 44 215, 48 228" fill="none" stroke="#7c9ec7" stroke-width="2" stroke-linecap="round" opacity="0.38"/>
+
+    <path d="M 151 156 C 158 174, 162 198, 161 224 C 156 234, 146 238, 137 232 C 142 222, 143 207, 139 196 C 145 184, 147 170, 151 156 Z" fill="url(#w3_mantle_r)" stroke="#3b2414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 154 184 C 156 200, 156 215, 152 228" fill="none" stroke="#7c9ec7" stroke-width="2" stroke-linecap="round" opacity="0.32"/>
+  </g>
+
+  <!-- Clasped prayer hands centered at (100, 212), ~30 wide -->
+  <g stroke="#3b2414" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 100 194 C 95.5 194, 91.2 199, 88.2 205.5 C 85.4 211.5, 85 218.5, 86.5 223.8 C 88.4 228.5, 94.5 229.8, 100 227.5 C 105.5 229.8, 111.6 228.5, 113.5 223.8 C 115 218.5, 114.6 211.5, 111.8 205.5 C 108.8 199, 104.5 194, 100 194 Z" fill="url(#w3_skin_hand)" stroke-width="2.5"/>
+    <!-- Soft hand shading and center prayer crease -->
+    <path d="M 100 194.5 L 100 227.5" fill="none" stroke-width="2"/>
+    <!-- Gentle thumb curves in front -->
+    <path d="M 99.2 205 C 95.8 207, 93.8 212.5, 94.2 218.5 C 94.5 222.5, 97 225, 99.5 225.5" fill="none" stroke="#6f4330" stroke-width="1.5"/>
+    <path d="M 100.8 205 C 104.2 207, 106.2 212.5, 105.8 218.5 C 105.5 222.5, 103 225, 100.5 225.5" fill="none" stroke="#6f4330" stroke-width="1.5"/>
+    <!-- Subtle finger tips detail -->
+    <path d="M 93 200.5 C 91.5 204.5, 90.2 209, 89.8 213.5" fill="none" stroke="#8a5942" stroke-width="1.2" opacity="0.65"/>
+    <path d="M 107 200.5 C 108.5 204.5, 109.8 209, 110.2 213.5" fill="none" stroke="#8a5942" stroke-width="1.2" opacity="0.65"/>
+    <!-- Subtle warm highlight on hands -->
+    <ellipse cx="94" cy="215" rx="2.4" ry="5" fill="#fff2e6" stroke="none" opacity="0.45"/>
+    <ellipse cx="106" cy="215" rx="2.4" ry="5" fill="#fff2e6" stroke="none" opacity="0.35"/>
+  </g>
+
+  <!-- Head, neck, auburn hair, younger rounder face, white veil -->
+  <g>
+    <!-- Shaded veil interior behind hair and neck -->
+    <path d="M 55 130 C 54 84, 60 28, 100 24 C 140 28, 146 84, 145 130 Z" fill="url(#w3_veil_back)"/>
+
+    <!-- Neck -->
+    <path d="M 91 108 L 109 108 L 111 129 Q 100 135 89 129 Z" fill="url(#w3_skin_neck)" stroke="#3b2414" stroke-width="2.2" stroke-linejoin="round"/>
+    <ellipse cx="100" cy="113" rx="8.5" ry="4.5" fill="#c48b6b" opacity="0.48"/>
+
+    <!-- Auburn hair back/sides behind face -->
+    <path d="M 64 114 C 62 84, 65 42, 100 33 C 135 42, 138 84, 136 114 C 128 118, 116 114, 100 114 C 84 114, 72 118, 64 114 Z" fill="url(#w3_hair)" stroke="#3b2414" stroke-width="2.2"/>
+
+    <!-- Younger rounder face centered at (100, 84), width 52 (x = 74..126) -->
+    <path d="M 74 80 C 74 58, 86 54, 100 54 C 114 54, 126 58, 126 80 C 126 100, 115 114, 100 114 C 85 114, 74 100, 74 80 Z" fill="url(#w3_skin_face)" stroke="#3b2414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Soft rosy cheeks -->
+    <circle cx="83" cy="94" r="7.8" fill="url(#w3_cheek)"/>
+    <circle cx="117" cy="94" r="7.8" fill="url(#w3_cheek)"/>
+
+    <!-- Calm friendly youthful facial features -->
+    <!-- Soft auburn eyebrows -->
+    <path d="M 82.5 75 Q 88.5 71.5 94 74" fill="none" stroke="#6d2d16" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M 106 74 Q 111.5 71.5 117.5 75" fill="none" stroke="#6d2d16" stroke-width="2.1" stroke-linecap="round"/>
+    <!-- Eyes with gentle warm catchlights -->
+    <path d="M 84 82 Q 88.5 78.2 93.2 81.8" fill="none" stroke="#3b2414" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="88.6" cy="83.4" rx="3.4" ry="3.8" fill="#3b2414"/>
+    <circle cx="89.7" cy="82" r="1.25" fill="#fffaf4"/>
+    <circle cx="87.5" cy="85" r="0.6" fill="#d9a88a" opacity="0.65"/>
+
+    <path d="M 106.8 81.8 Q 111.5 78.2 116 82" fill="none" stroke="#3b2414" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="111.4" cy="83.4" rx="3.4" ry="3.8" fill="#3b2414"/>
+    <circle cx="112.5" cy="82" r="1.25" fill="#fffaf4"/>
+    <circle cx="110.3" cy="85" r="0.6" fill="#d9a88a" opacity="0.65"/>
+
+    <!-- Small gentle nose -->
+    <ellipse cx="100" cy="89" rx="1.6" ry="2.2" fill="#fff4ea" opacity="0.55"/>
+    <path d="M 97.8 91.5 Q 100 94 102.2 91.5" fill="none" stroke="#ad7156" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Warm calm smile -->
+    <path d="M 94.2 100.5 Q 100 105.5 105.8 100.5 Q 100 102.4 94.2 100.5 Z" fill="#d97b6d" opacity="0.62"/>
+    <path d="M 93.8 100.2 Q 100 104.8 106.2 100.2" fill="none" stroke="#6b3424" stroke-width="1.9" stroke-linecap="round"/>
+
+    <!-- Front auburn hair waves framing forehead and temples -->
+    <path d="M 100 49 C 93 41, 76 44, 68 62 C 65 72, 66 86, 70 98 C 72 90, 73 79, 75 70 C 78 60, 88 56, 100 54 Z" fill="url(#w3_hair)" stroke="#3b2414" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 100 49 C 107 41, 124 44, 132 62 C 135 72, 134 86, 130 98 C 128 90, 127 79, 125 70 C 122 60, 112 56, 100 54 Z" fill="url(#w3_hair)" stroke="#3b2414" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Copper-auburn highlights on hair -->
+    <path d="M 94 46 C 84 46, 75 53, 71 66 C 77 57, 86 52, 96 51 Z" fill="url(#w3_hair_hi)"/>
+    <path d="M 106 46 C 116 46, 125 53, 129 66 C 123 57, 114 52, 104 51 Z" fill="url(#w3_hair_hi)" opacity="0.85"/>
+    <path d="M 88 49 C 80 52, 74 59, 71 70" fill="none" stroke="#571e0e" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 112 49 C 120 52, 126 59, 129 70" fill="none" stroke="#571e0e" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- White veil over head (top at y = 14) falling softly over shoulders -->
+    <path d="M 100 14 C 128 14, 146 34, 148 70 C 149 98, 151 118, 154 139 C 155 150, 150 159, 142 162 C 135 164, 128 158, 125 148 C 122 138, 122 126, 126 112 C 132 98, 134 80, 132 62 C 129 44, 117 34, 100 34 C 83 34, 71 44, 68 62 C 66 80, 68 98, 74 112 C 78 126, 78 138, 75 148 C 72 158, 65 164, 58 162 C 50 159, 45 150, 46 139 C 49 118, 51 98, 52 70 C 54 34, 72 14, 100 14 Z" fill="url(#w3_veil_main)" stroke="#3b2414" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Soft painterly shading & highlights on white veil -->
+    <path d="M 73 25 C 82 18, 92 17, 104 17 C 114 18, 122 22, 127 27 C 118 23, 108 22, 98 22 C 88 22, 80 24, 73 25 Z" fill="#ffffff" opacity="0.72"/>
+    <path d="M 65 46 C 58 68, 58 104, 57 148 L 65 156 C 67 116, 67 84, 70 54 Z" fill="url(#w3_veil_sh)"/>
+    <path d="M 135 46 C 142 68, 142 104, 143 148 L 135 156 C 133 116, 133 84, 130 54 Z" fill="url(#w3_veil_sh)"/>
+    <path d="M 72 114 C 74 128, 74 142, 70 154 L 62 158 C 66 144, 67 128, 66 112 Z" fill="url(#w3_veil_sh)" opacity="0.75"/>
+    <path d="M 128 114 C 126 128, 126 142, 130 154 L 138 158 C 134 144, 133 128, 134 112 Z" fill="url(#w3_veil_sh)" opacity="0.75"/>
+    <!-- Delicate veil drapery ink lines -->
+    <path d="M 61 56 C 56 84, 55 114, 54 148" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.52"/>
+    <path d="M 68 108 C 68 126, 67 142, 64 156" fill="none" stroke="#3b2414" stroke-width="1.4" stroke-linecap="round" opacity="0.48"/>
+    <path d="M 139 56 C 144 84, 145 114, 146 148" fill="none" stroke="#3b2414" stroke-width="1.5" stroke-linecap="round" opacity="0.52"/>
+    <path d="M 132 108 C 132 126, 133 142, 136 156" fill="none" stroke="#3b2414" stroke-width="1.4" stroke-linecap="round" opacity="0.48"/>
+  </g>
+</svg>

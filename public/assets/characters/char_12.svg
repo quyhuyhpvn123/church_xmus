@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Gingerbread person with white icing zigzags and gumdrop buttons -->
+  <defs>
+    <radialGradient id="c12_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#8f5321"/>
+      <stop offset="62%" stop-color="#572c0e"/>
+      <stop offset="100%" stop-color="#2e1405"/>
+    </radialGradient>
+    <radialGradient id="c12_cookie" cx="44%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#e89e54"/>
+      <stop offset="68%" stop-color="#c9762e"/>
+      <stop offset="100%" stop-color="#9c5117"/>
+    </radialGradient>
+    <radialGradient id="c12_gum_g" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#72e088"/>
+      <stop offset="55%" stop-color="#28a34c"/>
+      <stop offset="100%" stop-color="#15662d"/>
+    </radialGradient>
+    <radialGradient id="c12_gum_r" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ff7a84"/>
+      <stop offset="55%" stop-color="#e32b3b"/>
+      <stop offset="100%" stop-color="#991420"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c12_bg)"/>
+  <g opacity="0.26" fill="#ffebc2">
+    <circle cx="50" cy="72" r="4.5"/>
+    <circle cx="206" cy="72" r="4"/>
+    <circle cx="44" cy="166" r="3.5"/>
+    <circle cx="212" cy="166" r="3.5"/>
+    <circle cx="128" cy="24" r="3"/>
+    <circle cx="76" cy="38" r="2.8"/>
+    <circle cx="180" cy="38" r="2.8"/>
+  </g>
+  <!-- Gingerbread cookie shoulders -->
+  <path d="M46 256 C50 194 82 174 128 174 C174 174 206 194 210 256 Z" fill="url(#c12_cookie)"/>
+  <!-- Piped white icing wave along shoulders -->
+  <path d="M68 206 Q83 192 98 206 Q113 220 128 206 Q143 192 158 206 Q173 220 188 206" fill="none" stroke="#fffdf7" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Gingerbread head -->
+  <ellipse cx="128" cy="116" rx="65" ry="59" fill="url(#c12_cookie)"/>
+  <!-- Subtle toasted cookie rim highlight -->
+  <ellipse cx="128" cy="116" rx="61" ry="55" fill="none" stroke="#f5b876" stroke-width="2.5" opacity="0.35"/>
+  <!-- White icing zigzag across head -->
+  <path d="M74 91 L88 75 L102 89 L115 71 L128 85 L141 71 L154 89 L168 75 L182 91" fill="none" stroke="#854211" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+  <path d="M74 88 L88 72 L102 86 L115 68 L128 82 L141 68 L154 86 L168 72 L182 88" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- White icing curved eyebrows -->
+  <path d="M93 104 Q103 97 113 103" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M143 103 Q153 97 163 104" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Pink frosting cheek blush -->
+  <ellipse cx="86" cy="134" rx="12" ry="7.5" fill="#ff8aa1" opacity="0.65"/>
+  <ellipse cx="170" cy="134" rx="12" ry="7.5" fill="#ff8aa1" opacity="0.65"/>
+  <!-- Chocolate-drop eyes -->
+  <ellipse cx="103" cy="119" rx="8" ry="9.5" fill="#2b160e"/>
+  <circle cx="100" cy="115" r="3.2" fill="#ffffff"/>
+  <circle cx="106" cy="123" r="1.4" fill="#ffffff"/>
+  <ellipse cx="153" cy="119" rx="8" ry="9.5" fill="#2b160e"/>
+  <circle cx="150" cy="115" r="3.2" fill="#ffffff"/>
+  <circle cx="156" cy="123" r="1.4" fill="#ffffff"/>
+  <!-- Cute red candy nose & piped smile -->
+  <circle cx="128" cy="129" r="5" fill="#e63544"/>
+  <circle cx="126.5" cy="127.5" r="1.6" fill="#ffffff" opacity="0.75"/>
+  <path d="M108 142 Q128 160 148 142" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M110 143 Q128 158 146 143" fill="none" stroke="#e63544" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Festive red frosting bow tie -->
+  <path d="M128 184 L106 173 L106 195 Z" fill="#e32b3b"/>
+  <path d="M128 184 L150 173 L150 195 Z" fill="#e32b3b"/>
+  <circle cx="128" cy="184" r="6" fill="#ff616e"/>
+  <!-- Gumdrop buttons -->
+  <circle cx="128" cy="216" r="12" fill="url(#c12_gum_g)"/>
+  <circle cx="124" cy="212" r="3.5" fill="#ffffff" opacity="0.75"/>
+  <circle cx="128" cy="244" r="12" fill="url(#c12_gum_r)"/>
+  <circle cx="124" cy="240" r="3.5" fill="#ffffff" opacity="0.75"/>
+</svg>

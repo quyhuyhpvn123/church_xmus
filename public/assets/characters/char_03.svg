@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Grandpa with round glasses, short white beard, dark green flat cap -->
+  <defs>
+    <radialGradient id="c03_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#7d2538"/>
+      <stop offset="65%" stop-color="#4d1421"/>
+      <stop offset="100%" stop-color="#290810"/>
+    </radialGradient>
+    <radialGradient id="c03_skin" cx="48%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#fbd9c0"/>
+      <stop offset="75%" stop-color="#edb996"/>
+      <stop offset="100%" stop-color="#d89d79"/>
+    </radialGradient>
+    <linearGradient id="c03_cap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c6647"/>
+      <stop offset="65%" stop-color="#1b452f"/>
+      <stop offset="100%" stop-color="#112e1f"/>
+    </linearGradient>
+    <linearGradient id="c03_beard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#eef1f6"/>
+      <stop offset="100%" stop-color="#d4dce6"/>
+    </linearGradient>
+    <linearGradient id="c03_coat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c9a57c"/>
+      <stop offset="100%" stop-color="#8f6c47"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c03_bg)"/>
+  <g opacity="0.22" fill="#ffe4a1">
+    <circle cx="52" cy="74" r="4.5"/>
+    <circle cx="202" cy="82" r="3.5"/>
+    <circle cx="48" cy="176" r="4"/>
+    <circle cx="208" cy="172" r="3.2"/>
+    <circle cx="128" cy="24" r="3"/>
+  </g>
+  <!-- Shoulders & cozy cardigan over vest -->
+  <path d="M46 256 C50 198 78 180 128 180 C178 180 206 198 210 256 Z" fill="url(#c03_coat)"/>
+  <path d="M92 184 L128 242 L164 184 Z" fill="#6b1d2e"/>
+  <path d="M104 182 L128 206 L152 182 Z" fill="#f7f4ee"/>
+  <path d="M90 184 L128 244 L166 184" fill="none" stroke="#785838" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Neck -->
+  <rect x="114" y="168" width="28" height="22" rx="10" fill="#d89d79"/>
+  <!-- Ears -->
+  <circle cx="67" cy="124" r="12" fill="#e8b28e"/>
+  <circle cx="68" cy="124" r="6" fill="#d49874"/>
+  <circle cx="189" cy="124" r="12" fill="#e8b28e"/>
+  <circle cx="188" cy="124" r="6" fill="#d49874"/>
+  <!-- White hair tufts above ears -->
+  <ellipse cx="69" cy="105" rx="10" ry="13" fill="url(#c03_beard)"/>
+  <ellipse cx="187" cy="105" rx="10" ry="13" fill="url(#c03_beard)"/>
+  <!-- Head -->
+  <ellipse cx="128" cy="124" rx="60" ry="56" fill="url(#c03_skin)"/>
+  <!-- Cheek blush -->
+  <ellipse cx="86" cy="138" rx="11" ry="6.5" fill="#e87a7a" opacity="0.38"/>
+  <ellipse cx="170" cy="138" rx="11" ry="6.5" fill="#e87a7a" opacity="0.38"/>
+  <!-- Short white beard -->
+  <path d="M72 134 C72 168 96 190 128 190 C160 190 184 168 184 134 C174 146 160 152 146 150 L110 150 C96 152 82 146 72 134 Z" fill="url(#c03_beard)"/>
+  <!-- Kindly smile -->
+  <path d="M114 156 Q128 168 142 156" fill="none" stroke="#6b2e2e" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Fluffy white mustache -->
+  <path d="M128 144 C118 139 100 144 96 154 C108 158 122 155 128 150 C134 155 148 158 160 154 C156 144 138 139 128 144 Z" fill="#ffffff"/>
+  <!-- Rounded grandpa nose -->
+  <ellipse cx="128" cy="136" rx="9" ry="7" fill="#e6a682"/>
+  <ellipse cx="125" cy="134" rx="3" ry="2" fill="#ffe6d4" opacity="0.65"/>
+  <!-- Eyes -->
+  <ellipse cx="103" cy="120" rx="6.8" ry="8.4" fill="#261815"/>
+  <circle cx="100.5" cy="116.5" r="2.6" fill="#ffffff"/>
+  <ellipse cx="153" cy="120" rx="6.8" ry="8.4" fill="#261815"/>
+  <circle cx="150.5" cy="116.5" r="2.6" fill="#ffffff"/>
+  <!-- Round gold glasses -->
+  <circle cx="103" cy="121" r="18" fill="#ffffff" fill-opacity="0.16" stroke="#e5be67" stroke-width="4"/>
+  <circle cx="153" cy="121" r="18" fill="#ffffff" fill-opacity="0.16" stroke="#e5be67" stroke-width="4"/>
+  <path d="M121 120 Q128 116 135 120" fill="none" stroke="#e5be67" stroke-width="3.8" stroke-linecap="round"/>
+  <path d="M70 116 L85 119 M171 119 L186 116" stroke="#e5be67" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M92 111 L98 107 M142 111 L148 107" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  <!-- Bushy white eyebrows -->
+  <path d="M88 99 Q103 93 116 98" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M140 98 Q153 93 168 99" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Dark green flat cap -->
+  <path d="M64 84 C66 50 96 42 128 42 C160 42 190 50 192 84 Z" fill="url(#c03_cap)"/>
+  <path d="M60 85 C74 72 182 72 196 85 C186 96 70 96 60 85 Z" fill="#133322"/>
+  <path d="M82 58 Q128 48 174 58" fill="none" stroke="#448c65" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+</svg>

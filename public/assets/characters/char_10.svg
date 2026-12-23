@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Man with glasses, short beard, festive ugly Christmas sweater -->
+  <defs>
+    <radialGradient id="c10_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#254275"/>
+      <stop offset="65%" stop-color="#14264a"/>
+      <stop offset="100%" stop-color="#0a1329"/>
+    </radialGradient>
+    <radialGradient id="c10_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#efc198"/>
+      <stop offset="75%" stop-color="#dba174"/>
+      <stop offset="100%" stop-color="#c28559"/>
+    </radialGradient>
+    <linearGradient id="c10_hair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4d3124"/>
+      <stop offset="100%" stop-color="#2b1912"/>
+    </linearGradient>
+    <linearGradient id="c10_sweater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#df2e3c"/>
+      <stop offset="100%" stop-color="#9e1722"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c10_bg)"/>
+  <g opacity="0.22" fill="#ffe7a3">
+    <circle cx="52" cy="72" r="4"/>
+    <circle cx="204" cy="74" r="4"/>
+    <circle cx="44" cy="170" r="3.5"/>
+    <circle cx="212" cy="172" r="3.5"/>
+    <circle cx="178" cy="38" r="2.8"/>
+  </g>
+  <!-- Festive ugly Christmas sweater -->
+  <path d="M44 256 C48 198 78 180 128 180 C178 180 208 198 212 256 Z" fill="url(#c10_sweater)"/>
+  <!-- Green ribbed collar -->
+  <path d="M92 180 Q128 206 164 180 L160 196 Q128 218 96 196 Z" fill="#217343"/>
+  <!-- White zigzag Nordic sweater band -->
+  <path d="M62 222 L76 208 L90 222 L104 208 L118 222 L132 208 L146 222 L160 208 L174 222 L188 208 L196 218" fill="none" stroke="#fff8eb" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dotted knit row & white snowflake motifs -->
+  <g fill="#fff8eb">
+    <circle cx="76" cy="232" r="2.6"/>
+    <circle cx="96" cy="232" r="2.6"/>
+    <circle cx="116" cy="232" r="2.6"/>
+    <circle cx="136" cy="232" r="2.6"/>
+    <circle cx="156" cy="232" r="2.6"/>
+    <circle cx="176" cy="232" r="2.6"/>
+  </g>
+  <g stroke="#fff8eb" stroke-width="2.6" stroke-linecap="round">
+    <path d="M88 240 L88 252 M82 246 L94 246 M84 242 L92 250 M92 242 L84 250"/>
+    <path d="M128 240 L128 252 M122 246 L134 246 M124 242 L132 250 M132 242 L124 250"/>
+    <path d="M168 240 L168 252 M162 246 L174 246 M164 242 L172 250 M172 242 L164 250"/>
+  </g>
+  <!-- Neck -->
+  <rect x="113" y="166" width="30" height="24" rx="11" fill="#c28559"/>
+  <!-- Ears -->
+  <circle cx="67" cy="122" r="12" fill="#d69c70"/>
+  <circle cx="68" cy="122" r="6" fill="#bf8256"/>
+  <circle cx="189" cy="122" r="12" fill="#d69c70"/>
+  <circle cx="188" cy="122" r="6" fill="#bf8256"/>
+  <!-- Short styled dark brown hair -->
+  <path d="M66 116 C62 72 86 48 128 48 C168 48 192 70 190 116 Z" fill="url(#c10_hair)"/>
+  <!-- Head -->
+  <ellipse cx="128" cy="122" rx="60" ry="56" fill="url(#c10_skin)"/>
+  <!-- Swooped top bangs -->
+  <path d="M68 110 C70 68 96 52 128 52 C160 52 186 70 188 110 C176 86 154 78 134 86 C116 74 88 80 68 110 Z" fill="url(#c10_hair)"/>
+  <path d="M96 64 Q126 54 156 64" fill="none" stroke="#6e4736" stroke-width="3.8" stroke-linecap="round" opacity="0.45"/>
+  <!-- Short neatly trimmed beard & mustache -->
+  <path d="M72 132 C74 166 96 184 128 184 C160 184 182 166 184 132 C174 146 160 152 146 150 L110 150 C96 152 82 146 72 132 Z" fill="url(#c10_hair)"/>
+  <path d="M104 146 Q128 138 152 146 Q142 154 128 150 Q114 154 104 146 Z" fill="url(#c10_hair)"/>
+  <!-- Cheek blush -->
+  <ellipse cx="86" cy="136" rx="10.5" ry="6" fill="#e6706e" opacity="0.34"/>
+  <ellipse cx="170" cy="136" rx="10.5" ry="6" fill="#e6706e" opacity="0.34"/>
+  <!-- Friendly grin inside beard -->
+  <path d="M113 153 Q128 166 143 153 Z" fill="#ffffff"/>
+  <path d="M113 153 Q128 166 143 153" fill="none" stroke="#361c16" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Nose -->
+  <path d="M124 134 Q128 138 132 134" fill="none" stroke="#b5764c" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Eyebrows -->
+  <path d="M92 102 Q104 97 115 101" fill="none" stroke="#331e15" stroke-width="3.8" stroke-linecap="round"/>
+  <path d="M141 101 Q152 97 164 102" fill="none" stroke="#331e15" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <ellipse cx="103" cy="120" rx="6.6" ry="8.4" fill="#241512"/>
+  <circle cx="100.5" cy="116.5" r="2.6" fill="#ffffff"/>
+  <ellipse cx="153" cy="120" rx="6.6" ry="8.4" fill="#241512"/>
+  <circle cx="150.5" cy="116.5" r="2.6" fill="#ffffff"/>
+  <!-- Stylish dark-framed glasses -->
+  <rect x="83" y="107" width="38" height="25" rx="8" fill="#ffffff" fill-opacity="0.14" stroke="#261915" stroke-width="4.2"/>
+  <rect x="135" y="107" width="38" height="25" rx="8" fill="#ffffff" fill-opacity="0.14" stroke="#261915" stroke-width="4.2"/>
+  <path d="M121 118 L135 118 M69 115 L83 116 M173 116 L187 115" stroke="#261915" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 113 L97 110 M142 113 L149 110" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 256" width="512" height="256">
+  <!-- Symmetric pair of spread angel wings with empty center gap x 206..306 -->
+  <defs>
+    <linearGradient id="wings_back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#fff6d8"/>
+      <stop offset="100%" stop-color="#f5d77a"/>
+    </linearGradient>
+    <linearGradient id="wings_mid" x1="10%" y1="0%" x2="95%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="74%" stop-color="#fff8e0"/>
+      <stop offset="100%" stop-color="#f5d77a"/>
+    </linearGradient>
+    <linearGradient id="wings_front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="82%" stop-color="#fff9e6"/>
+      <stop offset="100%" stop-color="#f7de8d"/>
+    </linearGradient>
+  </defs>
+  <!-- Left wing (strictly within x 0..206) -->
+  <g stroke="#e8c668" stroke-width="1.8" stroke-linejoin="round">
+    <!-- Row 1: Outer long primary feathers -->
+    <path d="M196 118 C156 54 90 14 20 18 C10 24 22 46 48 56 C96 76 150 96 196 124 Z" fill="url(#wings_back)"/>
+    <path d="M194 124 C144 74 80 46 20 56 C12 64 26 84 54 90 C102 102 150 112 194 130 Z" fill="url(#wings_back)"/>
+    <path d="M192 130 C142 96 84 82 32 96 C24 106 38 124 66 126 C110 130 152 128 192 136 Z" fill="url(#wings_back)"/>
+    <path d="M190 136 C144 118 94 114 48 134 C42 146 58 160 84 158 C122 156 156 146 190 142 Z" fill="url(#wings_back)"/>
+    <path d="M188 142 C148 140 108 146 70 170 C66 182 82 192 106 186 C138 178 164 162 188 148 Z" fill="url(#wings_back)"/>
+    <path d="M188 146 C158 162 126 176 98 202 C96 214 112 220 132 208 C156 194 176 172 192 150 Z" fill="url(#wings_back)"/>
+    <path d="M192 148 C172 174 150 198 134 224 C136 234 152 234 166 218 C182 198 194 172 198 150 Z" fill="url(#wings_back)"/>
+    <!-- Row 2: Middle secondary feathers -->
+    <path d="M198 118 C164 72 114 46 66 56 C60 66 74 82 98 86 C134 94 168 106 198 124 Z" fill="url(#wings_mid)"/>
+    <path d="M196 124 C158 92 110 80 68 94 C64 104 78 118 102 118 C136 120 168 122 196 130 Z" fill="url(#wings_mid)"/>
+    <path d="M194 130 C158 114 116 112 80 130 C78 142 94 152 116 148 C144 144 170 138 194 136 Z" fill="url(#wings_mid)"/>
+    <path d="M192 136 C160 134 128 142 100 162 C100 174 116 180 136 172 C158 162 176 150 194 142 Z" fill="url(#wings_mid)"/>
+    <path d="M194 140 C170 152 146 168 128 190 C130 200 146 202 162 190 C178 176 190 158 198 144 Z" fill="url(#wings_mid)"/>
+    <!-- Row 3: Front upper covert feathers -->
+    <path d="M202 118 C176 82 142 66 106 76 C102 86 114 98 134 100 C158 104 182 112 202 124 Z" fill="url(#wings_front)"/>
+    <path d="M202 124 C174 102 142 96 114 108 C112 118 126 128 144 126 C166 126 186 126 202 130 Z" fill="url(#wings_front)"/>
+    <path d="M202 128 C178 120 150 124 128 138 C128 148 142 154 158 148 C176 142 190 136 202 134 Z" fill="url(#wings_front)"/>
+    <path d="M202 132 C184 138 164 148 150 164 C152 172 166 174 178 164 C190 154 198 144 204 136 Z" fill="url(#wings_front)"/>
+    <!-- Luminous shoulder highlight curve -->
+    <path d="M194 114 C166 80 130 58 84 44" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <!-- Right wing (exact mirror of left wing, strictly within x 306..512) -->
+  <g transform="translate(512 0) scale(-1 1)" stroke="#e8c668" stroke-width="1.8" stroke-linejoin="round">
+    <!-- Row 1: Outer long primary feathers -->
+    <path d="M196 118 C156 54 90 14 20 18 C10 24 22 46 48 56 C96 76 150 96 196 124 Z" fill="url(#wings_back)"/>
+    <path d="M194 124 C144 74 80 46 20 56 C12 64 26 84 54 90 C102 102 150 112 194 130 Z" fill="url(#wings_back)"/>
+    <path d="M192 130 C142 96 84 82 32 96 C24 106 38 124 66 126 C110 130 152 128 192 136 Z" fill="url(#wings_back)"/>
+    <path d="M190 136 C144 118 94 114 48 134 C42 146 58 160 84 158 C122 156 156 146 190 142 Z" fill="url(#wings_back)"/>
+    <path d="M188 142 C148 140 108 146 70 170 C66 182 82 192 106 186 C138 178 164 162 188 148 Z" fill="url(#wings_back)"/>
+    <path d="M188 146 C158 162 126 176 98 202 C96 214 112 220 132 208 C156 194 176 172 192 150 Z" fill="url(#wings_back)"/>
+    <path d="M192 148 C172 174 150 198 134 224 C136 234 152 234 166 218 C182 198 194 172 198 150 Z" fill="url(#wings_back)"/>
+    <!-- Row 2: Middle secondary feathers -->
+    <path d="M198 118 C164 72 114 46 66 56 C60 66 74 82 98 86 C134 94 168 106 198 124 Z" fill="url(#wings_mid)"/>
+    <path d="M196 124 C158 92 110 80 68 94 C64 104 78 118 102 118 C136 120 168 122 196 130 Z" fill="url(#wings_mid)"/>
+    <path d="M194 130 C158 114 116 112 80 130 C78 142 94 152 116 148 C144 144 170 138 194 136 Z" fill="url(#wings_mid)"/>
+    <path d="M192 136 C160 134 128 142 100 162 C100 174 116 180 136 172 C158 162 176 150 194 142 Z" fill="url(#wings_mid)"/>
+    <path d="M194 140 C170 152 146 168 128 190 C130 200 146 202 162 190 C178 176 190 158 198 144 Z" fill="url(#wings_mid)"/>
+    <!-- Row 3: Front upper covert feathers -->
+    <path d="M202 118 C176 82 142 66 106 76 C102 86 114 98 134 100 C158 104 182 112 202 124 Z" fill="url(#wings_front)"/>
+    <path d="M202 124 C174 102 142 96 114 108 C112 118 126 128 144 126 C166 126 186 126 202 130 Z" fill="url(#wings_front)"/>
+    <path d="M202 128 C178 120 150 124 128 138 C128 148 142 154 158 148 C176 142 190 136 202 134 Z" fill="url(#wings_front)"/>
+    <path d="M202 132 C184 138 164 148 150 164 C152 172 166 174 178 164 C190 154 198 144 204 136 Z" fill="url(#wings_front)"/>
+    <!-- Luminous shoulder highlight curve -->
+    <path d="M194 114 C166 80 130 58 84 44" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.85"/>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Woman wearing cream knit beanie with pom-pom, cozy red coat, long hair -->
+  <defs>
+    <radialGradient id="c09_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#22614b"/>
+      <stop offset="65%" stop-color="#133b2d"/>
+      <stop offset="100%" stop-color="#091f17"/>
+    </radialGradient>
+    <radialGradient id="c09_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#a16244"/>
+      <stop offset="72%" stop-color="#824b30"/>
+      <stop offset="100%" stop-color="#663822"/>
+    </radialGradient>
+    <linearGradient id="c09_hair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b1b19"/>
+      <stop offset="100%" stop-color="#140c0b"/>
+    </linearGradient>
+    <linearGradient id="c09_beanie" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="75%" stop-color="#efe3cf"/>
+      <stop offset="100%" stop-color="#d6c6ac"/>
+    </linearGradient>
+    <linearGradient id="c09_coat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#df3342"/>
+      <stop offset="100%" stop-color="#9c1824"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c09_bg)"/>
+  <g opacity="0.25" fill="#fff6de">
+    <circle cx="52" cy="74" r="4"/>
+    <circle cx="204" cy="76" r="3.5"/>
+    <circle cx="42" cy="156" r="3"/>
+    <circle cx="214" cy="158" r="3.5"/>
+    <circle cx="80" cy="40" r="2.8"/>
+    <circle cx="176" cy="40" r="2.8"/>
+  </g>
+  <!-- Long flowing wavy dark hair behind shoulders -->
+  <path d="M64 114 C52 152 46 206 54 256 L202 256 C210 206 204 152 192 114 C188 76 164 62 128 62 C92 62 68 76 64 114 Z" fill="url(#c09_hair)"/>
+  <!-- Cozy crimson winter coat -->
+  <path d="M52 256 C56 204 82 184 128 184 C174 184 200 204 204 256 Z" fill="url(#c09_coat)"/>
+  <!-- Plush cream coat lapels -->
+  <path d="M96 184 L128 214 L106 224 L84 196 Z" fill="url(#c09_beanie)"/>
+  <path d="M160 184 L128 214 L150 224 L172 196 Z" fill="url(#c09_beanie)"/>
+  <circle cx="128" cy="230" r="4.5" fill="#f5cc64"/>
+  <circle cx="128" cy="247" r="4.5" fill="#f5cc64"/>
+  <!-- Neck -->
+  <rect x="115" y="168" width="26" height="24" rx="10" fill="#663822"/>
+  <!-- Front hair strands framing cheeks -->
+  <path d="M72 110 C64 148 64 192 78 228 C86 206 84 166 84 134 Z" fill="url(#c09_hair)"/>
+  <path d="M184 110 C192 148 192 192 178 228 C170 206 172 166 172 134 Z" fill="url(#c09_hair)"/>
+  <!-- Face -->
+  <ellipse cx="128" cy="126" rx="56" ry="53" fill="url(#c09_skin)"/>
+  <!-- Hair part peeking below beanie -->
+  <path d="M74 112 C82 94 102 90 116 98 C104 92 90 98 78 118 Z" fill="url(#c09_hair)"/>
+  <path d="M182 112 C174 94 154 90 140 98 C152 92 166 98 178 118 Z" fill="url(#c09_hair)"/>
+  <!-- Cheek blush -->
+  <ellipse cx="90" cy="139" rx="11" ry="6.5" fill="#d95b5b" opacity="0.38"/>
+  <ellipse cx="166" cy="139" rx="11" ry="6.5" fill="#d95b5b" opacity="0.38"/>
+  <!-- Eyebrows -->
+  <path d="M97 110 Q105 105 113 110" fill="none" stroke="#1f1210" stroke-width="3" stroke-linecap="round"/>
+  <path d="M143 110 Q151 105 159 110" fill="none" stroke="#1f1210" stroke-width="3" stroke-linecap="round"/>
+  <!-- Eyes with soft lashes -->
+  <path d="M95 121 L98 123 M161 121 L158 123" stroke="#1a0e0c" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="105" cy="125" rx="7" ry="8.8" fill="#1a0e0c"/>
+  <circle cx="102.5" cy="121.5" r="2.8" fill="#ffffff"/>
+  <circle cx="107.5" cy="128.5" r="1.2" fill="#ffffff"/>
+  <ellipse cx="151" cy="125" rx="7" ry="8.8" fill="#1a0e0c"/>
+  <circle cx="148.5" cy="121.5" r="2.8" fill="#ffffff"/>
+  <circle cx="153.5" cy="128.5" r="1.2" fill="#ffffff"/>
+  <!-- Nose & warm smile -->
+  <path d="M125 135 Q128 138 131 135" fill="none" stroke="#5c311c" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M114 146 Q128 159 142 146" fill="none" stroke="#421717" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Cream knit beanie & pom-pom -->
+  <circle cx="128" cy="34" r="16" fill="url(#c09_beanie)"/>
+  <circle cx="124" cy="29" r="5" fill="#ffffff" opacity="0.8"/>
+  <path d="M68 88 C70 50 96 42 128 42 C160 42 186 50 188 88 Z" fill="url(#c09_beanie)"/>
+  <!-- Knit rib texture lines -->
+  <path d="M96 48 Q90 66 88 82 M114 44 Q112 64 112 80 M142 44 Q144 64 144 80 M160 48 Q166 66 168 82" fill="none" stroke="#d4c3a7" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Folded ribbed beanie cuff -->
+  <rect x="64" y="76" width="128" height="24" rx="12" fill="url(#c09_beanie)"/>
+  <path d="M84 79 L84 97 M102 78 L102 98 M120 78 L120 98 M136 78 L136 98 M154 78 L154 98 M172 79 L172 97" stroke="#d4c3a7" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

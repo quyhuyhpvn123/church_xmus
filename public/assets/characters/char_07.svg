@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Kid wearing a brown reindeer hoodie with antlers and red round nose -->
+  <defs>
+    <radialGradient id="c07_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#225e5c"/>
+      <stop offset="65%" stop-color="#133837"/>
+      <stop offset="100%" stop-color="#091f1f"/>
+    </radialGradient>
+    <radialGradient id="c07_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#ffe5c7"/>
+      <stop offset="75%" stop-color="#f5c99f"/>
+      <stop offset="100%" stop-color="#e0ae82"/>
+    </radialGradient>
+    <linearGradient id="c07_hood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a8683c"/>
+      <stop offset="65%" stop-color="#854d28"/>
+      <stop offset="100%" stop-color="#613519"/>
+    </linearGradient>
+    <linearGradient id="c07_antler" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0b584"/>
+      <stop offset="100%" stop-color="#b07f4f"/>
+    </linearGradient>
+    <radialGradient id="c07_nose" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ff6b74"/>
+      <stop offset="55%" stop-color="#e3222e"/>
+      <stop offset="100%" stop-color="#9e111b"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c07_bg)"/>
+  <g opacity="0.22" fill="#ffe9ad">
+    <circle cx="48" cy="70" r="4"/>
+    <circle cx="208" cy="70" r="4"/>
+    <circle cx="44" cy="170" r="3.5"/>
+    <circle cx="212" cy="170" r="3.5"/>
+    <circle cx="128" cy="24" r="3"/>
+  </g>
+  <!-- Antlers -->
+  <path d="M96 68 L84 26 M88 46 L72 40 M91 54 L103 34" fill="none" stroke="url(#c07_antler)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 68 L172 26 M168 46 L184 40 M165 54 L153 34" fill="none" stroke="url(#c07_antler)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Reindeer ears on hood -->
+  <ellipse cx="64" cy="84" rx="18" ry="11" transform="rotate(-24 64 84)" fill="url(#c07_hood)"/>
+  <ellipse cx="64" cy="84" rx="10" ry="5.5" transform="rotate(-24 64 84)" fill="#e8c39e"/>
+  <ellipse cx="192" cy="84" rx="18" ry="11" transform="rotate(24 192 84)" fill="url(#c07_hood)"/>
+  <ellipse cx="192" cy="84" rx="10" ry="5.5" transform="rotate(24 192 84)" fill="#e8c39e"/>
+  <!-- Hoodie body -->
+  <path d="M50 256 C54 198 82 178 128 178 C174 178 202 198 206 256 Z" fill="url(#c07_hood)"/>
+  <!-- Tan belly patch on hoodie -->
+  <path d="M88 256 C90 216 106 202 128 202 C150 202 166 216 168 256 Z" fill="#e6c39c" opacity="0.88"/>
+  <!-- Hood outer shell -->
+  <ellipse cx="128" cy="124" rx="71" ry="66" fill="url(#c07_hood)"/>
+  <!-- Hood inner rim -->
+  <ellipse cx="128" cy="128" rx="58" ry="54" fill="#522c14"/>
+  <!-- Face inside hood -->
+  <ellipse cx="128" cy="129" rx="53" ry="50" fill="url(#c07_skin)"/>
+  <!-- Cute dark bangs peeking inside hood -->
+  <path d="M77 116 C82 86 104 78 128 78 C152 78 174 86 179 116 C168 98 152 94 138 102 C128 92 114 104 102 98 C90 104 82 104 77 116 Z" fill="#2e1c17"/>
+  <!-- Cheek blush -->
+  <ellipse cx="91" cy="141" rx="10.5" ry="6" fill="#f2747c" opacity="0.44"/>
+  <ellipse cx="165" cy="141" rx="10.5" ry="6" fill="#f2747c" opacity="0.44"/>
+  <!-- Eyebrows -->
+  <path d="M97 113 Q105 108 113 112" fill="none" stroke="#36201a" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M143 112 Q151 108 159 113" fill="none" stroke="#36201a" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <ellipse cx="105" cy="127" rx="7" ry="8.8" fill="#241512"/>
+  <circle cx="102.5" cy="123.5" r="2.8" fill="#ffffff"/>
+  <circle cx="107.5" cy="130.5" r="1.2" fill="#ffffff"/>
+  <ellipse cx="151" cy="127" rx="7" ry="8.8" fill="#241512"/>
+  <circle cx="148.5" cy="123.5" r="2.8" fill="#ffffff"/>
+  <circle cx="153.5" cy="130.5" r="1.2" fill="#ffffff"/>
+  <!-- Nose & joyful smile -->
+  <path d="M125 137 Q128 140 131 137" fill="none" stroke="#cf966b" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M113 147 Q128 164 143 147 Q128 150 113 147 Z" fill="#8c272c"/>
+  <ellipse cx="128" cy="155" rx="7.5" ry="4" fill="#f07278"/>
+  <path d="M112 146 Q128 151 144 146" fill="none" stroke="#54211e" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Red round reindeer nose perched on top of hood -->
+  <circle cx="128" cy="66" r="11" fill="url(#c07_nose)"/>
+  <circle cx="124" cy="62" r="3.4" fill="#ffffff" opacity="0.8"/>
+  <!-- Hoodie drawstrings with cream pom-poms -->
+  <path d="M110 186 Q106 206 108 220 M146 186 Q150 206 148 220" fill="none" stroke="#fff4e0" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="108" cy="223" r="6" fill="#fff4e0"/>
+  <circle cx="148" cy="223" r="6" fill="#fff4e0"/>
+</svg>

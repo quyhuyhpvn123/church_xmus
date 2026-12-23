@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Hanging mistletoe sprig with red satin bow and golden radial glow -->
+  <defs>
+    <radialGradient id="mistletoe_glow" cx="50%" cy="52%" r="50%">
+      <stop offset="0%" stop-color="#ffec9e" stop-opacity="0.62"/>
+      <stop offset="52%" stop-color="#ffd257" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffd257" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mistletoe_leaf_a" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#76d468"/>
+      <stop offset="52%" stop-color="#339445"/>
+      <stop offset="100%" stop-color="#195c2a"/>
+    </linearGradient>
+    <linearGradient id="mistletoe_leaf_b" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#64c45c"/>
+      <stop offset="58%" stop-color="#28803b"/>
+      <stop offset="100%" stop-color="#144a22"/>
+    </linearGradient>
+    <radialGradient id="mistletoe_berry" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#eef5f0"/>
+      <stop offset="100%" stop-color="#b8cfc0"/>
+    </radialGradient>
+    <linearGradient id="mistletoe_ribbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5260"/>
+      <stop offset="48%" stop-color="#d61e2e"/>
+      <stop offset="100%" stop-color="#8c0d19"/>
+    </linearGradient>
+    <linearGradient id="mistletoe_ribbon_dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bd1726"/>
+      <stop offset="100%" stop-color="#780b15"/>
+    </linearGradient>
+  </defs>
+  <!-- Magical soft golden glow -->
+  <circle cx="128" cy="134" r="114" fill="url(#mistletoe_glow)"/>
+  <!-- Tiny golden sparkles -->
+  <g fill="#fff5c2" opacity="0.78">
+    <circle cx="62" cy="96" r="3"/>
+    <circle cx="196" cy="94" r="2.8"/>
+    <circle cx="54" cy="176" r="2.5"/>
+    <circle cx="202" cy="174" r="3"/>
+    <circle cx="128" cy="228" r="2.6"/>
+  </g>
+  <!-- Golden hanging loop -->
+  <path d="M128 54 C118 24 138 24 128 54" fill="none" stroke="#f5cb5c" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Ribbon tails behind sprig -->
+  <path d="M122 72 C104 94 84 108 66 116 L80 120 L74 132 C98 118 116 98 128 78 Z" fill="url(#mistletoe_ribbon_dark)"/>
+  <path d="M134 72 C152 94 172 108 190 116 L176 120 L182 132 C158 118 140 98 128 78 Z" fill="url(#mistletoe_ribbon_dark)"/>
+  <!-- Branching green stems -->
+  <g fill="none" stroke="#2c6e34" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 74 Q124 114 118 158"/>
+    <path d="M128 74 Q134 116 140 160"/>
+    <path d="M125 98 Q98 112 74 132"/>
+    <path d="M131 98 Q158 112 182 132"/>
+  </g>
+  <!-- 6 glossy mistletoe leaves -->
+  <!-- Upper left leaf -->
+  <path d="M122 96 C94 94 58 106 48 124 C42 134 52 146 66 142 C88 136 108 118 122 96 Z" fill="url(#mistletoe_leaf_b)"/>
+  <path d="M116 100 Q86 112 58 132" fill="none" stroke="#a6eb98" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Upper right leaf -->
+  <path d="M134 96 C162 94 198 106 208 124 C214 134 204 146 190 142 C168 136 148 118 134 96 Z" fill="url(#mistletoe_leaf_b)"/>
+  <path d="M140 100 Q170 112 198 132" fill="none" stroke="#a6eb98" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Mid left leaf -->
+  <path d="M120 116 C92 128 66 154 64 176 C64 188 78 194 90 184 C108 168 118 144 120 116 Z" fill="url(#mistletoe_leaf_a)"/>
+  <path d="M115 124 Q94 148 74 176" fill="none" stroke="#b5f2a8" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Mid right leaf -->
+  <path d="M136 116 C164 128 190 154 192 176 C192 188 178 194 166 184 C148 168 138 144 136 116 Z" fill="url(#mistletoe_leaf_a)"/>
+  <path d="M141 124 Q162 148 182 176" fill="none" stroke="#b5f2a8" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Lower left leaf -->
+  <path d="M124 136 C106 160 96 192 104 212 C110 222 124 220 128 206 C132 184 132 160 124 136 Z" fill="url(#mistletoe_leaf_a)"/>
+  <path d="M123 144 Q115 174 112 204" fill="none" stroke="#b5f2a8" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Lower right leaf -->
+  <path d="M132 136 C150 160 160 192 152 212 C146 222 132 220 128 206 C124 184 124 160 132 136 Z" fill="url(#mistletoe_leaf_b)"/>
+  <path d="M133 144 Q141 174 144 204" fill="none" stroke="#a6eb98" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Cluster of 6 pearly white mistletoe berries -->
+  <g>
+    <circle cx="110" cy="126" r="10.5" fill="url(#mistletoe_berry)"/>
+    <circle cx="106.5" cy="122.5" r="3.2" fill="#ffffff"/>
+    <circle cx="112" cy="133" r="1.4" fill="#5e7868"/>
+    <circle cx="146" cy="126" r="10.5" fill="url(#mistletoe_berry)"/>
+    <circle cx="142.5" cy="122.5" r="3.2" fill="#ffffff"/>
+    <circle cx="144" cy="133" r="1.4" fill="#5e7868"/>
+    <circle cx="128" cy="120" r="11" fill="url(#mistletoe_berry)"/>
+    <circle cx="124.5" cy="116" r="3.5" fill="#ffffff"/>
+    <circle cx="128" cy="128" r="1.5" fill="#5e7868"/>
+    <circle cx="116" cy="146" r="10.5" fill="url(#mistletoe_berry)"/>
+    <circle cx="112.5" cy="142.5" r="3.2" fill="#ffffff"/>
+    <circle cx="116" cy="153.5" r="1.4" fill="#5e7868"/>
+    <circle cx="140" cy="146" r="10.5" fill="url(#mistletoe_berry)"/>
+    <circle cx="136.5" cy="142.5" r="3.2" fill="#ffffff"/>
+    <circle cx="140" cy="153.5" r="1.4" fill="#5e7868"/>
+    <circle cx="128" cy="162" r="11" fill="url(#mistletoe_berry)"/>
+    <circle cx="124.5" cy="158" r="3.4" fill="#ffffff"/>
+    <circle cx="128" cy="170" r="1.5" fill="#5e7868"/>
+  </g>
+  <!-- Red satin ribbon bow on top -->
+  <path d="M124 68 C102 42 74 44 74 66 C74 86 102 86 124 72 Z" fill="url(#mistletoe_ribbon)"/>
+  <path d="M132 68 C154 42 182 44 182 66 C182 86 154 86 132 72 Z" fill="url(#mistletoe_ribbon)"/>
+  <!-- Satin highlights on bow loops -->
+  <path d="M84 62 Q98 54 114 66" fill="none" stroke="#ff9aa2" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+  <path d="M172 62 Q158 54 142 66" fill="none" stroke="#ff9aa2" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+  <path d="M86 74 Q102 76 116 70" fill="none" stroke="#800c16" stroke-width="2.4" stroke-linecap="round" opacity="0.45"/>
+  <path d="M170 74 Q154 76 140 70" fill="none" stroke="#800c16" stroke-width="2.4" stroke-linecap="round" opacity="0.45"/>
+  <!-- Bow center knot -->
+  <rect x="116" y="57" width="24" height="24" rx="9" fill="url(#mistletoe_ribbon)"/>
+  <ellipse cx="125" cy="64" rx="5.5" ry="3" fill="#ff9ca4" opacity="0.6"/>
+</svg>

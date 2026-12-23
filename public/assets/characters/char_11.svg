@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Friendly snowman with black top hat, carrot nose, coal smile, red scarf -->
+  <defs>
+    <radialGradient id="c11_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#2c5c99"/>
+      <stop offset="65%" stop-color="#173561"/>
+      <stop offset="100%" stop-color="#0b1b38"/>
+    </radialGradient>
+    <radialGradient id="c11_snow" cx="42%" cy="34%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#edf5fc"/>
+      <stop offset="100%" stop-color="#c6ddf0"/>
+    </radialGradient>
+    <linearGradient id="c11_hat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c4252"/>
+      <stop offset="65%" stop-color="#222530"/>
+      <stop offset="100%" stop-color="#13151c"/>
+    </linearGradient>
+    <linearGradient id="c11_scarf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eb3443"/>
+      <stop offset="100%" stop-color="#ab1825"/>
+    </linearGradient>
+    <linearGradient id="c11_carrot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9933"/>
+      <stop offset="100%" stop-color="#d95814"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c11_bg)"/>
+  <g opacity="0.55" fill="#ffffff">
+    <circle cx="48" cy="78" r="4"/>
+    <circle cx="206" cy="72" r="3.5"/>
+    <circle cx="42" cy="158" r="3"/>
+    <circle cx="212" cy="166" r="4"/>
+    <circle cx="72" cy="40" r="2.8"/>
+    <circle cx="192" cy="42" r="2.5"/>
+    <circle cx="198" cy="118" r="2.5"/>
+    <circle cx="56" cy="118" r="2.5"/>
+  </g>
+  <!-- Snowman shoulders -->
+  <path d="M48 256 C52 200 82 180 128 180 C174 180 204 200 208 256 Z" fill="url(#c11_snow)"/>
+  <circle cx="128" cy="222" r="7" fill="#23262e"/>
+  <circle cx="126" cy="220" r="2" fill="#6b7285"/>
+  <circle cx="128" cy="244" r="7" fill="#23262e"/>
+  <circle cx="126" cy="242" r="2" fill="#6b7285"/>
+  <!-- Snowman head -->
+  <ellipse cx="128" cy="130" rx="62" ry="56" fill="url(#c11_snow)"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="86" cy="140" rx="12" ry="7" fill="#f77c8d" opacity="0.48"/>
+  <ellipse cx="170" cy="140" rx="12" ry="7" fill="#f77c8d" opacity="0.48"/>
+  <!-- Coal eyes -->
+  <ellipse cx="104" cy="122" rx="7.5" ry="9" fill="#1d2028"/>
+  <circle cx="101.5" cy="118.5" r="3" fill="#ffffff"/>
+  <circle cx="106.5" cy="125.5" r="1.3" fill="#ffffff"/>
+  <ellipse cx="152" cy="122" rx="7.5" ry="9" fill="#1d2028"/>
+  <circle cx="149.5" cy="118.5" r="3" fill="#ffffff"/>
+  <circle cx="154.5" cy="125.5" r="1.3" fill="#ffffff"/>
+  <!-- Coal pebble smile -->
+  <g fill="#22252e">
+    <circle cx="105" cy="151" r="4"/>
+    <circle cx="115" cy="158" r="4.2"/>
+    <circle cx="128" cy="161" r="4.4"/>
+    <circle cx="141" cy="158" r="4.2"/>
+    <circle cx="151" cy="151" r="4"/>
+  </g>
+  <!-- Carrot nose -->
+  <path d="M126 127 L166 134 L126 142 C119 141 119 128 126 127 Z" fill="url(#c11_carrot)"/>
+  <path d="M135 130 L134 137 M146 132 L145 137" stroke="#b84209" stroke-width="2" stroke-linecap="round"/>
+  <path d="M129 131 L148 133" stroke="#ffc782" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+  <!-- Red scarf -->
+  <path d="M148 196 L174 194 L180 242 L150 244 Z" fill="url(#c11_scarf)"/>
+  <path d="M149 216 L176 214 L177 222 L150 224 Z" fill="#f7cf54"/>
+  <path d="M153 244 L153 253 M161 244 L161 253 M169 243 L169 252 M176 242 L176 251" stroke="#fff3d6" stroke-width="3" stroke-linecap="round"/>
+  <rect x="74" y="174" width="108" height="30" rx="15" fill="url(#c11_scarf)"/>
+  <path d="M84 189 L172 189" stroke="#f7cf54" stroke-width="3.5" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <!-- Black top hat with red ribbon and holly -->
+  <g transform="rotate(-4 128 74)">
+    <rect x="90" y="24" width="76" height="50" rx="8" fill="url(#c11_hat)"/>
+    <rect x="90" y="59" width="76" height="13" fill="url(#c11_scarf)"/>
+    <rect x="70" y="70" width="116" height="13" rx="6.5" fill="#1b1e26"/>
+    <path d="M98 32 L98 54" stroke="#5b6378" stroke-width="3.5" stroke-linecap="round" opacity="0.5"/>
+    <!-- Holly sprig on hatband -->
+    <ellipse cx="144" cy="61" rx="9" ry="5" transform="rotate(-28 144 61)" fill="#2a8a47"/>
+    <ellipse cx="156" cy="63" rx="9" ry="5" transform="rotate(20 156 63)" fill="#23753b"/>
+    <circle cx="149" cy="64" r="4" fill="#ff3b4b"/>
+    <circle cx="155" cy="67" r="3.6" fill="#d91e2e"/>
+  </g>
+</svg>

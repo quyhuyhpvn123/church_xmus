@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Jolly Santa Claus with fluffy white beard, rosy cheeks, red hat, warm golden glow -->
+  <defs>
+    <radialGradient id="csanta_bg" cx="50%" cy="46%" r="66%">
+      <stop offset="0%" stop-color="#ffe17d"/>
+      <stop offset="42%" stop-color="#d97b2b"/>
+      <stop offset="76%" stop-color="#8c1f24"/>
+      <stop offset="100%" stop-color="#450c12"/>
+    </radialGradient>
+    <radialGradient id="csanta_glow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#fff4bf" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#ffd25e" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffd25e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="csanta_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#ffe0ca"/>
+      <stop offset="72%" stop-color="#f5be9d"/>
+      <stop offset="100%" stop-color="#e09e79"/>
+    </radialGradient>
+    <linearGradient id="csanta_red" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f23545"/>
+      <stop offset="60%" stop-color="#c91a29"/>
+      <stop offset="100%" stop-color="#8f0f1a"/>
+    </linearGradient>
+    <linearGradient id="csanta_fur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#f2f5fa"/>
+      <stop offset="100%" stop-color="#d5deeb"/>
+    </linearGradient>
+    <radialGradient id="csanta_nose" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffaba8"/>
+      <stop offset="65%" stop-color="#e86f6b"/>
+      <stop offset="100%" stop-color="#c74a48"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#csanta_bg)"/>
+  <circle cx="128" cy="122" r="114" fill="url(#csanta_glow)"/>
+  <g opacity="0.65" fill="#fff7cc">
+    <circle cx="48" cy="76" r="4"/>
+    <circle cx="206" cy="134" r="3.5"/>
+    <circle cx="44" cy="166" r="3.5"/>
+    <circle cx="204" cy="54" r="3"/>
+    <circle cx="70" cy="40" r="3"/>
+    <circle cx="212" cy="182" r="3.5"/>
+  </g>
+  <!-- Plush red Santa coat shoulders -->
+  <path d="M40 256 C46 196 76 178 128 178 C180 178 210 196 216 256 Z" fill="url(#csanta_red)"/>
+  <rect x="115" y="196" width="26" height="60" fill="url(#csanta_fur)"/>
+  <!-- Ears -->
+  <circle cx="67" cy="122" r="12" fill="#f0b592"/>
+  <circle cx="189" cy="122" r="12" fill="#f0b592"/>
+  <!-- Head -->
+  <ellipse cx="128" cy="122" rx="61" ry="56" fill="url(#csanta_skin)"/>
+  <!-- Big fluffy cloud-like white beard -->
+  <path d="M68 126 C60 156 68 188 86 202 C92 222 110 232 128 232 C146 232 164 222 170 202 C188 188 196 156 188 126 C180 144 166 150 152 146 L104 146 C90 150 76 144 68 126 Z" fill="url(#csanta_fur)"/>
+  <!-- Beard volume highlights -->
+  <path d="M84 188 Q104 214 128 214 Q152 214 172 188" fill="none" stroke="#dce4f0" stroke-width="3" stroke-linecap="round"/>
+  <!-- Extra-rosy Santa cheeks -->
+  <ellipse cx="86" cy="132" rx="13" ry="8" fill="#f26b70" opacity="0.56"/>
+  <ellipse cx="170" cy="132" rx="13" ry="8" fill="#f26b70" opacity="0.56"/>
+  <!-- Jolly open smiling mouth -->
+  <path d="M111 148 Q128 171 145 148 Z" fill="#8f1e26"/>
+  <ellipse cx="128" cy="160" rx="8.5" ry="4.5" fill="#f2747b"/>
+  <!-- Big curling fluffy white mustache -->
+  <path d="M128 134 C112 126 86 134 80 150 C92 158 114 156 128 145 C142 156 164 158 176 150 C170 134 144 126 128 134 Z" fill="#ffffff"/>
+  <path d="M88 148 Q108 152 124 143 M168 148 Q148 152 132 143" fill="none" stroke="#dce4f0" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Plump rosy nose -->
+  <ellipse cx="128" cy="129" rx="11" ry="8.5" fill="url(#csanta_nose)"/>
+  <ellipse cx="124.5" cy="126.5" rx="3.4" ry="2.2" fill="#ffe8e6" opacity="0.75"/>
+  <!-- Twinkling Santa eyes -->
+  <ellipse cx="104" cy="115" rx="7.2" ry="9" fill="#241512"/>
+  <circle cx="101.5" cy="111.5" r="3" fill="#ffffff"/>
+  <circle cx="106.5" cy="118.5" r="1.3" fill="#ffffff"/>
+  <ellipse cx="152" cy="115" rx="7.2" ry="9" fill="#241512"/>
+  <circle cx="149.5" cy="111.5" r="3" fill="#ffffff"/>
+  <circle cx="154.5" cy="118.5" r="1.3" fill="#ffffff"/>
+  <!-- Fluffy white eyebrows -->
+  <path d="M89 98 Q104 90 117 97" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M139 97 Q152 90 167 98" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+  <!-- Red Santa hat -->
+  <path d="M68 84 C74 34 108 18 146 25 C174 30 190 48 198 72 C180 70 168 60 160 68 C158 76 168 82 186 84 Z" fill="url(#csanta_red)"/>
+  <path d="M98 42 Q128 28 158 38" fill="none" stroke="#ff828c" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  <!-- Thick fluffy white fur trim -->
+  <path d="M60 85 C58 70 76 66 92 72 C104 64 120 66 128 71 C136 65 154 65 166 72 C182 66 198 72 196 86 C194 98 176 99 164 94 C150 100 136 96 128 94 C118 98 104 100 92 94 C78 99 61 97 60 85 Z" fill="url(#csanta_fur)"/>
+  <!-- Big fluffy white pom-pom -->
+  <circle cx="198" cy="76" r="15" fill="url(#csanta_fur)"/>
+  <circle cx="194" cy="71" r="4.8" fill="#ffffff" opacity="0.88"/>
+</svg>

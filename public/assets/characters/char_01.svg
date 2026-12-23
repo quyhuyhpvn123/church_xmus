@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Little boy with Santa hat -->
+  <defs>
+    <radialGradient id="c01_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#28467e"/>
+      <stop offset="60%" stop-color="#172c54"/>
+      <stop offset="100%" stop-color="#0d1832"/>
+    </radialGradient>
+    <radialGradient id="c01_skin" cx="46%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#ffe4cf"/>
+      <stop offset="75%" stop-color="#f8c8a7"/>
+      <stop offset="100%" stop-color="#e8ae89"/>
+    </radialGradient>
+    <linearGradient id="c01_hat" x1="20%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f03e4b"/>
+      <stop offset="65%" stop-color="#c91f2d"/>
+      <stop offset="100%" stop-color="#991421"/>
+    </linearGradient>
+    <linearGradient id="c01_fur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#f2f4f8"/>
+      <stop offset="100%" stop-color="#dce2ec"/>
+    </linearGradient>
+    <linearGradient id="c01_coat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c7a52"/>
+      <stop offset="100%" stop-color="#194d32"/>
+    </linearGradient>
+    <linearGradient id="c01_hair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8c5030"/>
+      <stop offset="100%" stop-color="#5c311b"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" fill="url(#c01_bg)"/>
+  <g opacity="0.22" fill="#ffe8a3">
+    <circle cx="52" cy="76" r="5"/>
+    <circle cx="204" cy="124" r="4"/>
+    <circle cx="44" cy="158" r="3.5"/>
+    <circle cx="192" cy="48" r="3"/>
+    <circle cx="72" cy="44" r="2.8"/>
+    <circle cx="212" cy="176" r="4.5"/>
+  </g>
+  <!-- Shoulders & green Christmas sweater -->
+  <path d="M52 256 C54 202 82 180 128 180 C174 180 202 202 204 256 Z" fill="url(#c01_coat)"/>
+  <path d="M88 184 Q128 214 168 184 L162 198 Q128 225 94 198 Z" fill="#f7eedc"/>
+  <path d="M98 228 L108 218 L118 228 L128 218 L138 228 L148 218 L158 228" fill="none" stroke="#f5cb5c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="240" r="5" fill="#f5cb5c"/>
+  <!-- Neck -->
+  <rect x="114" y="168" width="28" height="24" rx="12" fill="#e8ae89"/>
+  <ellipse cx="128" cy="176" rx="16" ry="7" fill="#d4936e" opacity="0.55"/>
+  <!-- Ears -->
+  <circle cx="67" cy="126" r="12" fill="#f2bc99"/>
+  <circle cx="68" cy="126" r="6" fill="#e29e79"/>
+  <circle cx="189" cy="126" r="12" fill="#f2bc99"/>
+  <circle cx="188" cy="126" r="6" fill="#e29e79"/>
+  <!-- Head -->
+  <ellipse cx="128" cy="124" rx="61" ry="56" fill="url(#c01_skin)"/>
+  <!-- Hair peeking under hat -->
+  <path d="M68 114 C66 86 92 78 128 78 C164 78 190 86 188 114 C180 96 168 92 154 96 C144 88 128 102 114 96 C98 104 82 94 68 114 Z" fill="url(#c01_hair)"/>
+  <path d="M114 88 Q128 106 144 90 Q134 108 118 102 Z" fill="url(#c01_hair)"/>
+  <!-- Cheek blush -->
+  <ellipse cx="86" cy="138" rx="12" ry="7" fill="#f47b7b" opacity="0.45"/>
+  <ellipse cx="170" cy="138" rx="12" ry="7" fill="#f47b7b" opacity="0.45"/>
+  <!-- Eyebrows -->
+  <path d="M95 108 Q104 103 113 107" fill="none" stroke="#5c311b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M143 107 Q152 103 161 108" fill="none" stroke="#5c311b" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <ellipse cx="104" cy="124" rx="7.5" ry="9.5" fill="#261714"/>
+  <circle cx="101" cy="120" r="3.2" fill="#ffffff"/>
+  <circle cx="107" cy="128" r="1.4" fill="#ffffff"/>
+  <ellipse cx="152" cy="124" rx="7.5" ry="9.5" fill="#261714"/>
+  <circle cx="149" cy="120" r="3.2" fill="#ffffff"/>
+  <circle cx="155" cy="128" r="1.4" fill="#ffffff"/>
+  <!-- Cute nose & joyful open smile -->
+  <path d="M124 134 Q128 138 132 134" fill="none" stroke="#d4936e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M112 145 Q128 164 144 145 Q128 148 112 145 Z" fill="#8f292e"/>
+  <ellipse cx="128" cy="154" rx="8" ry="4.5" fill="#f07278"/>
+  <path d="M111 144 Q128 150 145 144" fill="none" stroke="#59221f" stroke-width="3" stroke-linecap="round"/>
+  <!-- Santa Hat -->
+  <path d="M70 84 C74 36 108 20 144 26 C174 31 190 50 198 72 C182 70 170 60 162 66 C158 76 164 82 184 84 Z" fill="url(#c01_hat)"/>
+  <path d="M98 44 Q126 30 156 40" fill="none" stroke="#ff7a84" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  <!-- Fluffy white fur trim -->
+  <path d="M62 86 C60 72 78 68 92 74 C104 66 122 68 128 73 C136 67 154 67 166 74 C180 68 196 74 194 87 C192 98 176 98 164 94 C150 99 136 96 128 94 C118 97 104 99 92 94 C78 98 63 97 62 86 Z" fill="url(#c01_fur)"/>
+  <!-- White pom-pom -->
+  <circle cx="198" cy="76" r="14" fill="url(#c01_fur)"/>
+  <circle cx="194" cy="71" r="4.5" fill="#ffffff" opacity="0.85"/>
+</svg>
